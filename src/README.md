@@ -49,3 +49,33 @@ Limits found by trying it:
 `pyproject.toml` pins `dataprof==0.14.1`, the latest release on PyPI. These
 results are a first run; they will be rerun on 0.15.0 once it is published, and
 the rerun will be labelled as a separate result.
+
+## Harness
+
+- `run.py` downloads each listed version of each compared file, profiles it
+  once (reports cached in `data/reports/`, git-ignored: they hold sample
+  values), checks version N+1 against N with `policies/version-change.json`
+  and writes one row per pair to `results/versions.csv`. A pair already in the
+  CSV is skipped; a pair that ended in `error` is tried again.
+
+  ```
+  uv run python src/run.py                          # every dataset
+  uv run python src/run.py --dataset owner/name     # one dataset
+  uv run python src/run.py --last 3                 # newest 3 pairs of each file
+  ```
+
+  Each version is profiled with its Kaggle publication date as the reference
+  date, so date-age checks are judged as of the day the version appeared (see
+  `policies/README.md`). Columns of the CSV: both version numbers and dates,
+  SHA-256 of both files, whether they are byte-identical, rows, columns and
+  duplicate rows on each side, the verdict, the failed checks
+  (`code:column`), checks that could not be decided, column type changes
+  (`column:old>new`), the age of the newest date, the Kaggle version note and
+  `note_mentions_change`, which stays empty until the note is read by hand.
+- `confirm.py` re-derives every failed check (and every type change) with a
+  DuckDB query on the downloaded files and writes `results/confirmations.csv`
+  with the outcome (`confirmed`, `refuted`, `mismatch`, `not_run`) and the SQL.
+  It reads CSV with every column as text and applies dataprof's null tokens
+  (empty or blank, `null` and `nan` in any case, `NA`, `N/A`, `n/a`, `#N/A`,
+  `\N`, `None`) so counts are comparable. Run it from the repository root:
+  `uv run python src/confirm.py`.

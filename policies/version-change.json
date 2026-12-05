@@ -1,0 +1,8 @@
+{
+  "max_row_count_drop": 0,
+  "max_row_count_growth": 10,
+  "max_null_count_increase": {"*": 0},
+  "max_duplicate_rows": 0,
+  "forbid_removed_columns": true,
+  "forbid_added_columns": true
+}

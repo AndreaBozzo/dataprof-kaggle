@@ -157,7 +157,7 @@ def main() -> None:
         )
         print(sel["ref"], len(versions), "versions", total, "bytes", flush=True)
     path = Path(__file__).resolve().parent.parent / "datasets.json"
-    path.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
