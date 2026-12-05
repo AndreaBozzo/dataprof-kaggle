@@ -1,0 +1,1377 @@
+[
+  {
+    "ref": "sdelquin/pvpc-es",
+    "url": "https://www.kaggle.com/datasets/sdelquin/pvpc-es",
+    "title": "PVPC - Price for spanish electricity",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "pvpc.csv"
+    ],
+    "date_column": "Timestamp",
+    "max_date_age_days": 3,
+    "current_version": 1396,
+    "versions_listed": 10,
+    "largest_compared_bytes": 2172584,
+    "versions": [
+      {
+        "version": 1387,
+        "created": "2026-11-25 19:02:40.940000",
+        "notes": "Automatic Update 2026-11-25",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1388,
+        "created": "2026-11-26 19:03:30.597000",
+        "notes": "Automatic Update 2026-11-26",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1389,
+        "created": "2026-11-27 19:04:53.897000",
+        "notes": "Automatic Update 2026-11-27",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1390,
+        "created": "2026-11-28 19:06:00.017000",
+        "notes": "Automatic Update 2026-11-28",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1391,
+        "created": "2026-11-29 19:06:44.643000",
+        "notes": "Automatic Update 2026-11-29",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1392,
+        "created": "2026-11-30 19:07:10.663000",
+        "notes": "Automatic Update 2026-11-30",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1393,
+        "created": "2026-12-01 19:09:20.377000",
+        "notes": "Automatic Update 2026-12-01",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1394,
+        "created": "2026-12-02 19:09:52.137000",
+        "notes": "Automatic Update 2026-12-02",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1395,
+        "created": "2026-12-03 19:10:17.743000",
+        "notes": "Automatic Update 2026-12-03",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      },
+      {
+        "version": 1396,
+        "created": "2026-12-04 19:12:29.663000",
+        "notes": "Automatic Update 2026-12-04",
+        "bytes": {
+          "pvpc.csv": 2172584
+        }
+      }
+    ],
+    "why": "Hourly Spanish regulated electricity price, rebuilt daily; a price series with a fixed start whose end should advance each day."
+  },
+  {
+    "ref": "yash16jr/s-and-p500-daily-update-dataset",
+    "url": "https://www.kaggle.com/datasets/yash16jr/s-and-p500-daily-update-dataset",
+    "title": "S&P500 All assets- Daily Updated dataset",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "SnP_daily_update.csv"
+    ],
+    "date_column": null,
+    "max_date_age_days": null,
+    "current_version": 678,
+    "versions_listed": 10,
+    "largest_compared_bytes": 162803978,
+    "versions": [
+      {
+        "version": 669,
+        "created": "2026-11-26 05:16:57.157000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162723018
+        }
+      },
+      {
+        "version": 670,
+        "created": "2026-11-27 05:26:55.163000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162720084
+        }
+      },
+      {
+        "version": 671,
+        "created": "2026-11-28 05:38:44.910000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162758204
+        }
+      },
+      {
+        "version": 672,
+        "created": "2026-11-29 05:10:58.183000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162758155
+        }
+      },
+      {
+        "version": 673,
+        "created": "2026-11-30 05:27:37.770000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162759559
+        }
+      },
+      {
+        "version": 674,
+        "created": "2026-12-01 05:42:11.697000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162803978
+        }
+      },
+      {
+        "version": 675,
+        "created": "2026-12-02 05:21:34.707000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162530638
+        }
+      },
+      {
+        "version": 676,
+        "created": "2026-12-03 05:21:26.153000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162562020
+        }
+      },
+      {
+        "version": 677,
+        "created": "2026-12-04 05:25:50.470000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162279344
+        }
+      },
+      {
+        "version": 678,
+        "created": "2026-12-05 05:40:32.660000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "SnP_daily_update.csv": 162326505
+        }
+      }
+    ],
+    "why": "Daily prices for the S&P 500 constituents in one wide table (about 2,500 columns, header rows inside the data); the largest file of the set."
+  },
+  {
+    "ref": "pienik/unemployment-in-canada-by-province-1976-present",
+    "url": "https://www.kaggle.com/datasets/pienik/unemployment-in-canada-by-province-1976-present",
+    "title": "Unemployment in Canada, by Province (1976-Present)",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "Unemployment_Canada_1976_present.csv"
+    ],
+    "date_column": "REF_DATE",
+    "max_date_age_days": 75,
+    "current_version": 44,
+    "versions_listed": 10,
+    "largest_compared_bytes": 4515534,
+    "versions": [
+      {
+        "version": 35,
+        "created": "2026-02-21 06:11:46.490000",
+        "notes": "Automatic Update 2026-02-21",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 36,
+        "created": "2026-03-21 06:56:39.637000",
+        "notes": "Automatic Update 2026-03-21",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 37,
+        "created": "2026-04-22 06:33:00.423000",
+        "notes": "Automatic Update 2026-04-22",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 38,
+        "created": "2026-05-23 06:09:08.210000",
+        "notes": "Automatic Update 2026-05-23",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 39,
+        "created": "2026-06-23 06:54:12.580000",
+        "notes": "Automatic Update 2026-06-23",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 40,
+        "created": "2026-07-24 06:25:58.873000",
+        "notes": "Automatic Update 2026-07-24",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 41,
+        "created": "2026-08-24 06:39:50.203000",
+        "notes": "Automatic Update 2026-08-24",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 42,
+        "created": "2026-09-25 06:22:56.790000",
+        "notes": "Automatic Update 2026-09-25",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 43,
+        "created": "2026-10-26 06:19:18.230000",
+        "notes": "Automatic Update 2026-10-26",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      },
+      {
+        "version": 44,
+        "created": "2026-11-27 06:04:06.187000",
+        "notes": "Automatic Update 2026-11-27",
+        "bytes": {
+          "Unemployment_Canada_1976_present.csv": 4515534
+        }
+      }
+    ],
+    "why": "Monthly labour-force statistics by province, sex and age group; a public-sector series with a year-month text date."
+  },
+  {
+    "ref": "robikscube/zillow-home-value-index",
+    "url": "https://www.kaggle.com/datasets/robikscube/zillow-home-value-index",
+    "title": "Zillow Home Value Index (Updated Monthly)",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "ZHVI.csv",
+      "ZHVI.parquet"
+    ],
+    "date_column": null,
+    "max_date_age_days": null,
+    "current_version": 57,
+    "versions_listed": 10,
+    "largest_compared_bytes": 490507,
+    "versions": [
+      {
+        "version": 48,
+        "created": "2026-01-21 00:08:19.917000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 295527,
+          "ZHVI.parquet": 181732
+        }
+      },
+      {
+        "version": 49,
+        "created": "2026-02-21 00:07:18.767000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 296500,
+          "ZHVI.parquet": 182535
+        }
+      },
+      {
+        "version": 50,
+        "created": "2026-03-21 00:08:09.153000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 297330,
+          "ZHVI.parquet": 182995
+        }
+      },
+      {
+        "version": 51,
+        "created": "2026-05-21 00:07:36.650000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 298385,
+          "ZHVI.parquet": 183410
+        }
+      },
+      {
+        "version": 52,
+        "created": "2026-06-21 00:15:54.710000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 300172,
+          "ZHVI.parquet": 184266
+        }
+      },
+      {
+        "version": 53,
+        "created": "2026-07-21 00:10:13.043000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 301068,
+          "ZHVI.parquet": 184722
+        }
+      },
+      {
+        "version": 54,
+        "created": "2026-08-21 00:07:06.303000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 302170,
+          "ZHVI.parquet": 185137
+        }
+      },
+      {
+        "version": 55,
+        "created": "2026-09-21 00:08:10.543000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 303103,
+          "ZHVI.parquet": 185552
+        }
+      },
+      {
+        "version": 56,
+        "created": "2026-10-21 00:08:15.773000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 304153,
+          "ZHVI.parquet": 186354
+        }
+      },
+      {
+        "version": 57,
+        "created": "2026-11-21 00:09:24.367000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "ZHVI.csv": 291831,
+          "ZHVI.parquet": 185664
+        }
+      }
+    ],
+    "why": "Monthly home value index by state, published as CSV and Parquet in every version; the same data in two formats."
+  },
+  {
+    "ref": "bumjunkoo/us-vaccination-progress",
+    "url": "https://www.kaggle.com/datasets/bumjunkoo/us-vaccination-progress",
+    "title": "US Vaccination Progress",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "us_state_vaccinations.csv"
+    ],
+    "date_column": "date",
+    "max_date_age_days": 14,
+    "current_version": 323,
+    "versions_listed": 10,
+    "largest_compared_bytes": 4919927,
+    "versions": [
+      {
+        "version": 314,
+        "created": "2026-09-27 06:27:40.807000",
+        "notes": "Automatic Update 2026-09-27",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 315,
+        "created": "2026-10-04 06:40:50.927000",
+        "notes": "Automatic Update 2026-10-04",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 316,
+        "created": "2026-10-11 06:51:07.733000",
+        "notes": "Automatic Update 2026-10-11",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 317,
+        "created": "2026-10-19 06:09:05.597000",
+        "notes": "Automatic Update 2026-10-19",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 318,
+        "created": "2026-10-26 06:19:24.820000",
+        "notes": "Automatic Update 2026-10-26",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 319,
+        "created": "2026-11-02 06:33:06.417000",
+        "notes": "Automatic Update 2026-11-02",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 320,
+        "created": "2026-11-09 06:44:08.237000",
+        "notes": "Automatic Update 2026-11-09",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 321,
+        "created": "2026-11-16 06:48:23.970000",
+        "notes": "Automatic Update 2026-11-16",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 322,
+        "created": "2026-11-23 06:58:28.463000",
+        "notes": "Automatic Update 2026-11-23",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      },
+      {
+        "version": 323,
+        "created": "2026-12-01 06:08:52.713000",
+        "notes": "Automatic Update 2026-12-01",
+        "bytes": {
+          "us_state_vaccinations.csv": 4919927
+        }
+      }
+    ],
+    "why": "State-level US vaccination counts, updated weekly; many numeric columns with gaps."
+  },
+  {
+    "ref": "davidmarkawad/boston-crime-incident-reports",
+    "url": "https://www.kaggle.com/datasets/davidmarkawad/boston-crime-incident-reports",
+    "title": "Boston Crime Incident Reports (Live)",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "boston_crime_all.parquet"
+    ],
+    "date_column": "OCCURRED_ON_DATE",
+    "max_date_age_days": 7,
+    "current_version": 128,
+    "versions_listed": 10,
+    "largest_compared_bytes": 23139367,
+    "versions": [
+      {
+        "version": 119,
+        "created": "2026-11-24 23:48:29.917000",
+        "notes": "Daily full refresh 2026-11-24: 970,292 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23021809
+        }
+      },
+      {
+        "version": 120,
+        "created": "2026-11-25 23:50:20.193000",
+        "notes": "Daily full refresh 2026-11-25: 970,471 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23063439
+        }
+      },
+      {
+        "version": 121,
+        "created": "2026-11-26 23:51:07.060000",
+        "notes": "Daily full refresh 2026-11-26: 970,737 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23066574
+        }
+      },
+      {
+        "version": 122,
+        "created": "2026-11-27 23:47:26.090000",
+        "notes": "Daily full refresh 2026-11-27: 971,019 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23078522
+        }
+      },
+      {
+        "version": 123,
+        "created": "2026-11-28 23:49:40.003000",
+        "notes": "Daily full refresh 2026-11-28: 971,199 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23139367
+        }
+      },
+      {
+        "version": 124,
+        "created": "2026-11-29 23:51:42.877000",
+        "notes": "Daily full refresh 2026-11-29: 971,310 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23044815
+        }
+      },
+      {
+        "version": 125,
+        "created": "2026-11-30 23:53:02.557000",
+        "notes": "Daily full refresh 2026-11-30: 971,505 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23042204
+        }
+      },
+      {
+        "version": 126,
+        "created": "2026-12-02 23:50:06.850000",
+        "notes": "Daily full refresh 2026-12-02: 971,898 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23097043
+        }
+      },
+      {
+        "version": 127,
+        "created": "2026-12-03 23:49:38.877000",
+        "notes": "Daily full refresh 2026-12-03: 972,135 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23043580
+        }
+      },
+      {
+        "version": 128,
+        "created": "2026-12-04 23:50:19.207000",
+        "notes": "Daily full refresh 2026-12-04: 972,393 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23095692
+        }
+      }
+    ],
+    "why": "City of Boston incident reports (Parquet, about one million rows), fully refreshed daily; the version note states the row count."
+  },
+  {
+    "ref": "adamtbradley/massachusetts-unemployment-claims-data",
+    "url": "https://www.kaggle.com/datasets/adamtbradley/massachusetts-unemployment-claims-data",
+    "title": "Massachusetts Unemployment Claims Data",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "initial_claims_by_city_or_town.csv"
+    ],
+    "date_column": "Week-Ending Date",
+    "max_date_age_days": 14,
+    "current_version": 61,
+    "versions_listed": 10,
+    "largest_compared_bytes": 15777403,
+    "versions": [
+      {
+        "version": 52,
+        "created": "2026-09-28 09:00:52.617000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15391375
+        }
+      },
+      {
+        "version": 53,
+        "created": "2026-10-05 08:59:29.613000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15475938
+        }
+      },
+      {
+        "version": 54,
+        "created": "2026-10-12 08:43:01.893000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15475938
+        }
+      },
+      {
+        "version": 55,
+        "created": "2026-10-19 08:30:37.533000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15475938
+        }
+      },
+      {
+        "version": 56,
+        "created": "2026-10-26 08:38:21.370000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15560319
+        }
+      },
+      {
+        "version": 57,
+        "created": "2026-11-02 08:37:17.667000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15602534
+        }
+      },
+      {
+        "version": 58,
+        "created": "2026-11-09 08:28:41.420000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15645204
+        }
+      },
+      {
+        "version": 59,
+        "created": "2026-11-16 08:26:11.460000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15688640
+        }
+      },
+      {
+        "version": 60,
+        "created": "2026-11-23 08:32:58.683000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15733641
+        }
+      },
+      {
+        "version": 61,
+        "created": "2026-11-30 08:44:49.523000",
+        "notes": "Update",
+        "bytes": {
+          "initial_claims_by_city_or_town.csv": 15777403
+        }
+      }
+    ],
+    "why": "Weekly unemployment claims by town in Massachusetts, 66 columns; a public-sector feed that appends each week."
+  },
+  {
+    "ref": "anthonyylee/seattle-combined-tree-point",
+    "url": "https://www.kaggle.com/datasets/anthonyylee/seattle-combined-tree-point",
+    "title": "Seattle Combined Tree Point (Auto Updated)",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "Seattle_Combined_Tree_Point.json"
+    ],
+    "date_column": null,
+    "max_date_age_days": null,
+    "current_version": 145,
+    "versions_listed": 10,
+    "largest_compared_bytes": 1069838,
+    "versions": [
+      {
+        "version": 136,
+        "created": "2026-10-03 07:39:56.567000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1057582
+        }
+      },
+      {
+        "version": 137,
+        "created": "2026-10-10 07:36:59.043000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1069753
+        }
+      },
+      {
+        "version": 138,
+        "created": "2026-10-17 07:16:02.623000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1057852
+        }
+      },
+      {
+        "version": 139,
+        "created": "2026-10-24 07:07:26.267000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1069838
+        }
+      },
+      {
+        "version": 140,
+        "created": "2026-10-31 07:16:47.003000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1057713
+        }
+      },
+      {
+        "version": 141,
+        "created": "2026-11-07 07:23:08.583000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1069799
+        }
+      },
+      {
+        "version": 142,
+        "created": "2026-11-14 07:25:24.900000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1057789
+        }
+      },
+      {
+        "version": 143,
+        "created": "2026-11-21 07:13:33.303000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1069744
+        }
+      },
+      {
+        "version": 144,
+        "created": "2026-11-28 07:31:11.780000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1057870
+        }
+      },
+      {
+        "version": 145,
+        "created": "2026-12-05 07:43:06.110000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "Seattle_Combined_Tree_Point.json": 1069704
+        }
+      }
+    ],
+    "why": "City of Seattle tree inventory as a GeoJSON FeatureCollection updated weekly; a JSON input that is not a flat list of records."
+  },
+  {
+    "ref": "nationaldigitalau/qld-bushfire-incidents-current",
+    "url": "https://www.kaggle.com/datasets/nationaldigitalau/qld-bushfire-incidents-current",
+    "title": "Current bushfire incidents and warnings",
+    "licence": "Attribution 4.0 International (CC BY 4.0)",
+    "files": [
+      "data.csv",
+      "data.json",
+      "data.parquet"
+    ],
+    "date_column": null,
+    "max_date_age_days": null,
+    "current_version": 49,
+    "versions_listed": 10,
+    "largest_compared_bytes": 178571,
+    "versions": [
+      {
+        "version": 40,
+        "created": "2026-11-22 21:22:09.137000",
+        "notes": "publicdata.au version 2026-11-23, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-11-23/",
+        "bytes": {
+          "data.csv": 23262,
+          "data.json": 33343,
+          "data.parquet": 20275
+        }
+      },
+      {
+        "version": 41,
+        "created": "2026-11-25 20:47:26.433000",
+        "notes": "publicdata.au version 2026-11-25, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-11-25/",
+        "bytes": {
+          "data.csv": 48768,
+          "data.json": 64752,
+          "data.parquet": 24151
+        }
+      },
+      {
+        "version": 42,
+        "created": "2026-11-25 21:19:22.907000",
+        "notes": "publicdata.au version 2026-11-26, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-11-26/",
+        "bytes": {
+          "data.csv": 66171,
+          "data.json": 86100,
+          "data.parquet": 26300
+        }
+      },
+      {
+        "version": 43,
+        "created": "2026-11-26 21:23:23.153000",
+        "notes": "publicdata.au version 2026-11-27, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-11-27/",
+        "bytes": {
+          "data.csv": 62062,
+          "data.json": 81010,
+          "data.parquet": 25888
+        }
+      },
+      {
+        "version": 44,
+        "created": "2026-11-27 21:18:03.233000",
+        "notes": "publicdata.au version 2026-11-28, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-11-28/",
+        "bytes": {
+          "data.csv": 42444,
+          "data.json": 56892,
+          "data.parquet": 21893
+        }
+      },
+      {
+        "version": 45,
+        "created": "2026-11-28 20:57:52.903000",
+        "notes": "publicdata.au version 2026-11-29, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-11-29/",
+        "bytes": {
+          "data.csv": 40406,
+          "data.json": 54423,
+          "data.parquet": 21795
+        }
+      },
+      {
+        "version": 46,
+        "created": "2026-12-01 21:27:40.667000",
+        "notes": "publicdata.au version 2026-12-02, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-12-02/",
+        "bytes": {
+          "data.csv": 21891,
+          "data.json": 31643,
+          "data.parquet": 20315
+        }
+      },
+      {
+        "version": 47,
+        "created": "2026-12-02 21:28:02.243000",
+        "notes": "publicdata.au version 2026-12-03, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-12-03/",
+        "bytes": {
+          "data.csv": 22615,
+          "data.json": 32594,
+          "data.parquet": 17835
+        }
+      },
+      {
+        "version": 48,
+        "created": "2026-12-03 21:31:35.423000",
+        "notes": "publicdata.au version 2026-12-04, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-12-04/",
+        "bytes": {
+          "data.csv": 27748,
+          "data.json": 38820,
+          "data.parquet": 21032
+        }
+      },
+      {
+        "version": 49,
+        "created": "2026-12-04 21:46:37.007000",
+        "notes": "publicdata.au version 2026-12-05, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-12-05/",
+        "bytes": {
+          "data.csv": 20429,
+          "data.json": 29842,
+          "data.parquet": 19901
+        }
+      }
+    ],
+    "why": "Current Queensland bushfire incidents, a small government feed republished daily in CSV, JSON and Parquet; the row count follows the live incident list."
+  },
+  {
+    "ref": "compareinflation/inflation-and-cpi-108-countries-19142026",
+    "url": "https://www.kaggle.com/datasets/compareinflation/inflation-and-cpi-108-countries-19142026",
+    "title": "Monthly Consumer Price Index by Country, from 1914",
+    "licence": "Database: Open Database, Contents: © Original Authors",
+    "files": [
+      "consumer-price-index-108-countries.csv"
+    ],
+    "date_column": null,
+    "max_date_age_days": null,
+    "current_version": 62,
+    "versions_listed": 10,
+    "largest_compared_bytes": 4470825,
+    "versions": [
+      {
+        "version": 53,
+        "created": "2026-11-23 16:19:39.340000",
+        "notes": "Data to 2026-10 (50,822 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4467828
+        }
+      },
+      {
+        "version": 54,
+        "created": "2026-11-25 14:47:22.323000",
+        "notes": "Data to 2026-10 (50,830 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4468535
+        }
+      },
+      {
+        "version": 55,
+        "created": "2026-11-25 21:07:01.160000",
+        "notes": "Data to 2026-10 (50,830 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4468535
+        }
+      },
+      {
+        "version": 56,
+        "created": "2026-11-26 20:58:20.253000",
+        "notes": "Data to 2026-10 (50,830 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4468535
+        }
+      },
+      {
+        "version": 57,
+        "created": "2026-11-27 20:43:21.790000",
+        "notes": "Data to 2026-10 (50,830 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4468535
+        }
+      },
+      {
+        "version": 58,
+        "created": "2026-11-28 17:41:54.650000",
+        "notes": "Data to 2026-11 (50,831 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4468616
+        }
+      },
+      {
+        "version": 59,
+        "created": "2026-11-28 22:19:20.797000",
+        "notes": "Data to 2026-11 (50,832 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4468686
+        }
+      },
+      {
+        "version": 60,
+        "created": "2026-12-02 08:31:41.780000",
+        "notes": "Data to 2026-11 (50,853 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4470638
+        }
+      },
+      {
+        "version": 61,
+        "created": "2026-12-04 06:38:18.553000",
+        "notes": "Data to 2026-11 (50,854 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4470726
+        }
+      },
+      {
+        "version": 62,
+        "created": "2026-12-04 16:19:48.633000",
+        "notes": "Data to 2026-11 (50,855 rows)",
+        "bytes": {
+          "consumer-price-index-108-countries.csv": 4470825
+        }
+      }
+    ],
+    "why": "Monthly consumer price indices from national statistics offices; the version note states the row count, and some periods are quarterly text."
+  },
+  {
+    "ref": "fuelpriceseu/european-fuel-prices",
+    "url": "https://www.kaggle.com/datasets/fuelpriceseu/european-fuel-prices",
+    "title": "European Fuel Prices: EU Bulletin + Daily Averages",
+    "licence": "Attribution 4.0 International (CC BY 4.0)",
+    "files": [
+      "fp-d1-eu-weekly-panel.parquet"
+    ],
+    "date_column": "week",
+    "max_date_age_days": 21,
+    "current_version": 95,
+    "versions_listed": 10,
+    "largest_compared_bytes": 324083,
+    "versions": [
+      {
+        "version": 86,
+        "created": "2026-11-27 05:15:19.473000",
+        "notes": "d23: data built 2026-11-27T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 87,
+        "created": "2026-11-27 12:30:18.293000",
+        "notes": "d1: data built 2026-11-27T12:00Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 88,
+        "created": "2026-11-28 05:15:19.283000",
+        "notes": "d23: data built 2026-11-28T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 89,
+        "created": "2026-11-29 05:15:18.957000",
+        "notes": "d23: data built 2026-11-29T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 90,
+        "created": "2026-11-30 05:15:17.860000",
+        "notes": "d23: data built 2026-11-30T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 91,
+        "created": "2026-12-01 05:15:19.353000",
+        "notes": "d23: data built 2026-12-01T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 92,
+        "created": "2026-12-02 05:15:16.937000",
+        "notes": "d23: data built 2026-12-02T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 93,
+        "created": "2026-12-04 05:15:18.343000",
+        "notes": "d23: data built 2026-12-04T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 324083
+        }
+      },
+      {
+        "version": 94,
+        "created": "2026-12-04 12:30:17.970000",
+        "notes": "d1: data built 2026-12-04T12:00Z (version 2026-12) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 320497
+        }
+      },
+      {
+        "version": 95,
+        "created": "2026-12-05 05:15:18.510000",
+        "notes": "d23: data built 2026-12-05T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
+        "bytes": {
+          "fp-d1-eu-weekly-panel.parquet": 320497
+        }
+      }
+    ],
+    "why": "Weekly EU fuel prices from the European Commission oil bulletin (set D1 only; other sets carry a source without an open licence), rebuilt about daily."
+  },
+  {
+    "ref": "jeffreytucker701/global-earthquakes-m4-5-1990-present",
+    "url": "https://www.kaggle.com/datasets/jeffreytucker701/global-earthquakes-m4-5-1990-present",
+    "title": "Global Earthquakes M4.5+ (1990-2026, USGS)",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "earthquakes_m45_1990_present.csv"
+    ],
+    "date_column": "time",
+    "max_date_age_days": 14,
+    "current_version": 8,
+    "versions_listed": 8,
+    "largest_compared_bytes": 44319628,
+    "versions": [
+      {
+        "version": 1,
+        "created": "2026-10-16 04:49:09.790000",
+        "notes": "Initial release",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44065807
+        }
+      },
+      {
+        "version": 2,
+        "created": "2026-10-23 00:18:46.693000",
+        "notes": "weekly refresh 2026-10-23",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44109251
+        }
+      },
+      {
+        "version": 3,
+        "created": "2026-10-30 00:18:42.510000",
+        "notes": "weekly refresh 2026-10-30",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44160240
+        }
+      },
+      {
+        "version": 4,
+        "created": "2026-11-06 00:18:40.390000",
+        "notes": "weekly refresh 2026-11-06",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44188539
+        }
+      },
+      {
+        "version": 5,
+        "created": "2026-11-13 00:18:40.437000",
+        "notes": "weekly refresh 2026-11-13",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44228187
+        }
+      },
+      {
+        "version": 6,
+        "created": "2026-11-20 00:18:44.697000",
+        "notes": "weekly refresh 2026-11-20",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44262253
+        }
+      },
+      {
+        "version": 7,
+        "created": "2026-11-27 00:18:39.600000",
+        "notes": "weekly refresh 2026-11-27",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44288523
+        }
+      },
+      {
+        "version": 8,
+        "created": "2026-12-04 00:18:42.170000",
+        "notes": "weekly refresh 2026-12-04",
+        "bytes": {
+          "earthquakes_m45_1990_present.csv": 44319628
+        }
+      }
+    ],
+    "why": "USGS earthquake catalogue, magnitude 4.5 and above, refreshed weekly; older events can be revised, so rows change as well as append."
+  },
+  {
+    "ref": "ricardomattos05/jogos-do-campeonato-brasileiro",
+    "url": "https://www.kaggle.com/datasets/ricardomattos05/jogos-do-campeonato-brasileiro",
+    "title": "Brazilian Soccer Database",
+    "licence": "Attribution 4.0 International (CC BY 4.0)",
+    "files": [
+      "Data/Brasileirao_Matches.csv"
+    ],
+    "date_column": "datetime",
+    "max_date_age_days": 21,
+    "current_version": 290,
+    "versions_listed": 10,
+    "largest_compared_bytes": 295458,
+    "versions": [
+      {
+        "version": 281,
+        "created": "2026-10-01 07:36:30.783000",
+        "notes": "Automatic Update 2026-10-01",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 282,
+        "created": "2026-10-08 07:45:52.160000",
+        "notes": "Automatic Update 2026-10-08",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 283,
+        "created": "2026-10-16 07:06:55.577000",
+        "notes": "Automatic Update 2026-10-16",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 284,
+        "created": "2026-10-23 07:16:18.083000",
+        "notes": "Automatic Update 2026-10-23",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 285,
+        "created": "2026-10-30 07:30:32.340000",
+        "notes": "Automatic Update 2026-10-30",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 286,
+        "created": "2026-11-06 07:42:29.230000",
+        "notes": "Automatic Update 2026-11-06",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 287,
+        "created": "2026-11-13 07:46:50.117000",
+        "notes": "Automatic Update 2026-11-13",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 288,
+        "created": "2026-11-20 07:57:43.310000",
+        "notes": "Automatic Update 2026-11-20",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 289,
+        "created": "2026-11-28 07:05:17.353000",
+        "notes": "Automatic Update 2026-11-28",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      },
+      {
+        "version": 290,
+        "created": "2026-12-05 07:12:49.830000",
+        "notes": "Automatic Update 2026-12-05",
+        "bytes": {
+          "Data/Brasileirao_Matches.csv": 295458
+        }
+      }
+    ],
+    "why": "Brazilian football league match results, updated by a scheduled job; a sports file with scores that fill in after the match."
+  },
+  {
+    "ref": "g0dbeast/daily-grid-demand-of-india",
+    "url": "https://www.kaggle.com/datasets/g0dbeast/daily-grid-demand-of-india",
+    "title": "Daily Grid Demand Of India",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "demand_hourly.csv"
+    ],
+    "date_column": "timestamp",
+    "max_date_age_days": 3,
+    "current_version": 86,
+    "versions_listed": 10,
+    "largest_compared_bytes": 505817,
+    "versions": [
+      {
+        "version": 77,
+        "created": "2026-11-25 08:55:32.890000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 494396
+        }
+      },
+      {
+        "version": 78,
+        "created": "2026-11-26 08:41:00.827000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 495664
+        }
+      },
+      {
+        "version": 79,
+        "created": "2026-11-27 08:52:00.123000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 496930
+        }
+      },
+      {
+        "version": 80,
+        "created": "2026-11-28 08:10:48.767000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 498200
+        }
+      },
+      {
+        "version": 81,
+        "created": "2026-11-29 07:45:46.420000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 499469
+        }
+      },
+      {
+        "version": 82,
+        "created": "2026-11-30 08:47:24.100000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 500736
+        }
+      },
+      {
+        "version": 83,
+        "created": "2026-12-01 16:20:08.127000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 502006
+        }
+      },
+      {
+        "version": 84,
+        "created": "2026-12-02 16:14:41.857000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 503276
+        }
+      },
+      {
+        "version": 85,
+        "created": "2026-12-02 21:47:11.563000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 504547
+        }
+      },
+      {
+        "version": 86,
+        "created": "2026-12-04 13:03:30.417000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 505817
+        }
+      }
+    ],
+    "why": "Hourly electricity demand of India's national grid, appended by an automated job several times a day."
+  }
+]

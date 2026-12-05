@@ -1,0 +1,14 @@
+[project]
+name = "dataprof-kaggle"
+version = "0.0.0"
+description = "How public Kaggle datasets change between versions, measured with dataprof"
+requires-python = ">=3.11"
+dependencies = [
+    "dataprof==0.14.1",
+    "kagglehub",
+    "pandas",
+    "duckdb",
+]
+
+[tool.uv]
+package = false
