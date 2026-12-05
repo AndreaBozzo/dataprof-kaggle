@@ -19,6 +19,9 @@
         "notes": "Automatic Update 2026-11-25",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -27,6 +30,9 @@
         "notes": "Automatic Update 2026-11-26",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -35,6 +41,9 @@
         "notes": "Automatic Update 2026-11-27",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -43,6 +52,9 @@
         "notes": "Automatic Update 2026-11-28",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -51,6 +63,9 @@
         "notes": "Automatic Update 2026-11-29",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -59,6 +74,9 @@
         "notes": "Automatic Update 2026-11-30",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -67,6 +85,9 @@
         "notes": "Automatic Update 2026-12-01",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -75,6 +96,9 @@
         "notes": "Automatic Update 2026-12-02",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -83,6 +107,9 @@
         "notes": "Automatic Update 2026-12-03",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       },
       {
@@ -91,6 +118,9 @@
         "notes": "Automatic Update 2026-12-04",
         "bytes": {
           "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
       }
     ],
@@ -116,6 +146,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162723018
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "700dd6345a9f6429050084e18ea8702d7053d27919b39238db54cef9504021d3"
         }
       },
       {
@@ -124,6 +157,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162720084
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "f9b99435e6a52810c0fe306ea76775e03939c94b5c4c4c58a78eda198b79a352"
         }
       },
       {
@@ -132,6 +168,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162758204
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "e76ce5800433c73bc0530471740f5b2842a97668b89c8aafbb33996924f5ff7e"
         }
       },
       {
@@ -140,6 +179,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162758155
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "3b60c1df6d9022ba79b1cb8f514c046ccd370890246b59a0f5b7ab7766494d16"
         }
       },
       {
@@ -148,6 +190,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162759559
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "6622efffeedb50336c5d0ec82dc6107098d86119debaff4061b1d80cc27768b1"
         }
       },
       {
@@ -156,6 +201,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162803978
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "9ff798b3c099ff8983b1a936d9f0818bee11bd688d08d4f435545e57f81ab7f4"
         }
       },
       {
@@ -164,6 +212,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162530638
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "f8f281ac99735fd4fc41e8e3f9fffd649753b8432153a58ac75c84a1f5f22f3c"
         }
       },
       {
@@ -172,6 +223,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162562020
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "dfcc888956506399c1ca2dc1ba554a3104c1802821f4fe97d33d2a068f66037b"
         }
       },
       {
@@ -180,6 +234,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162279344
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "425896c93c5f0a91aff4296d23d8ba77843a537a918fc23fc6ed2ef7bcecc83c"
         }
       },
       {
@@ -188,107 +245,13 @@
         "notes": "Automatic Update",
         "bytes": {
           "SnP_daily_update.csv": 162326505
+        },
+        "sha256": {
+          "SnP_daily_update.csv": "fe924bd718233f333e54cf7d9ef1aef68b850cd9cf841478fa7a36f4664a0a0e"
         }
       }
     ],
     "why": "Daily prices for the S&P 500 constituents in one wide table (about 2,500 columns, header rows inside the data); the largest file of the set."
-  },
-  {
-    "ref": "pienik/unemployment-in-canada-by-province-1976-present",
-    "url": "https://www.kaggle.com/datasets/pienik/unemployment-in-canada-by-province-1976-present",
-    "title": "Unemployment in Canada, by Province (1976-Present)",
-    "licence": "CC0: Public Domain",
-    "files": [
-      "Unemployment_Canada_1976_present.csv"
-    ],
-    "date_column": "REF_DATE",
-    "max_date_age_days": 75,
-    "current_version": 44,
-    "versions_listed": 10,
-    "largest_compared_bytes": 4515534,
-    "versions": [
-      {
-        "version": 35,
-        "created": "2026-02-21 06:11:46.490000",
-        "notes": "Automatic Update 2026-02-21",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 36,
-        "created": "2026-03-21 06:56:39.637000",
-        "notes": "Automatic Update 2026-03-21",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 37,
-        "created": "2026-04-22 06:33:00.423000",
-        "notes": "Automatic Update 2026-04-22",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 38,
-        "created": "2026-05-23 06:09:08.210000",
-        "notes": "Automatic Update 2026-05-23",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 39,
-        "created": "2026-06-23 06:54:12.580000",
-        "notes": "Automatic Update 2026-06-23",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 40,
-        "created": "2026-07-24 06:25:58.873000",
-        "notes": "Automatic Update 2026-07-24",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 41,
-        "created": "2026-08-24 06:39:50.203000",
-        "notes": "Automatic Update 2026-08-24",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 42,
-        "created": "2026-09-25 06:22:56.790000",
-        "notes": "Automatic Update 2026-09-25",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 43,
-        "created": "2026-10-26 06:19:18.230000",
-        "notes": "Automatic Update 2026-10-26",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      },
-      {
-        "version": 44,
-        "created": "2026-11-27 06:04:06.187000",
-        "notes": "Automatic Update 2026-11-27",
-        "bytes": {
-          "Unemployment_Canada_1976_present.csv": 4515534
-        }
-      }
-    ],
-    "why": "Monthly labour-force statistics by province, sex and age group; a public-sector series with a year-month text date."
   },
   {
     "ref": "robikscube/zillow-home-value-index",
@@ -312,6 +275,10 @@
         "bytes": {
           "ZHVI.csv": 295527,
           "ZHVI.parquet": 181732
+        },
+        "sha256": {
+          "ZHVI.csv": "9c9afb3e78ea2659b34c2c35f341f883fb88a4898e9881681a9c62572779911b",
+          "ZHVI.parquet": "b309beca27c97712d881e2720b85055ff700fdc81903d58d2a84dfdaa4811469"
         }
       },
       {
@@ -321,6 +288,10 @@
         "bytes": {
           "ZHVI.csv": 296500,
           "ZHVI.parquet": 182535
+        },
+        "sha256": {
+          "ZHVI.csv": "3acae1913c3c79897741bd072fc18850d3ad72a1e53cb4433122f02cff22c6cb",
+          "ZHVI.parquet": "c00022cb7bcab518e78767a6dcdb4bfd4f5c158ed35de6acbf1bdf59d54a53db"
         }
       },
       {
@@ -330,6 +301,10 @@
         "bytes": {
           "ZHVI.csv": 297330,
           "ZHVI.parquet": 182995
+        },
+        "sha256": {
+          "ZHVI.csv": "f24092b5eb7878a3d9f6cc5f7ed46fe6795abfdbb2a16353bbc0400c354ca575",
+          "ZHVI.parquet": "8bfa76fba19253ed3751bd34a98157c8795b8e7c78cec341a5a2722872e94191"
         }
       },
       {
@@ -339,6 +314,10 @@
         "bytes": {
           "ZHVI.csv": 298385,
           "ZHVI.parquet": 183410
+        },
+        "sha256": {
+          "ZHVI.csv": "3e978fe177b71a50f03cc9cc01823a538fee3ddf195ff2cf2d48747e4f095323",
+          "ZHVI.parquet": "614d4aafe274b424611b5cc9a51c2a9dd622351d3be929a8ebc230a221c5e303"
         }
       },
       {
@@ -348,6 +327,10 @@
         "bytes": {
           "ZHVI.csv": 300172,
           "ZHVI.parquet": 184266
+        },
+        "sha256": {
+          "ZHVI.csv": "a834a204ef21ca566d5900da2b04711437928b30e001ce2fc78796d9cb72de9e",
+          "ZHVI.parquet": "3016454df9a2fc8653b834a4bd47ad652a9f42a586672f3ed0dd47680d6bf85e"
         }
       },
       {
@@ -357,6 +340,10 @@
         "bytes": {
           "ZHVI.csv": 301068,
           "ZHVI.parquet": 184722
+        },
+        "sha256": {
+          "ZHVI.csv": "ea7cacd271c120d6e21c51c46f3b7f96f6e9a76e0ffb589843306a2e705fc13d",
+          "ZHVI.parquet": "d49ec3877cdfd509f3eb8c7b0fd5daadfdac90dfec6a8f78a5dd3d6d5d6aa8ba"
         }
       },
       {
@@ -366,6 +353,10 @@
         "bytes": {
           "ZHVI.csv": 302170,
           "ZHVI.parquet": 185137
+        },
+        "sha256": {
+          "ZHVI.csv": "7bf84b245be55577158c96e0b0bd0a16d8fb18d4c723468d70b4472ee348632b",
+          "ZHVI.parquet": "4a70116c4470b8546706f5b66a2e97adabd86fa23272437664605f44401b9808"
         }
       },
       {
@@ -375,6 +366,10 @@
         "bytes": {
           "ZHVI.csv": 303103,
           "ZHVI.parquet": 185552
+        },
+        "sha256": {
+          "ZHVI.csv": "41100bf19e34edb23ff8f71e97e7b0ccd19e31e28fd8315c77456cbdb3637daf",
+          "ZHVI.parquet": "4075dace8ec3643c97d1c9387304d3572132d4953d813ea0e941a03de1a03e5e"
         }
       },
       {
@@ -384,6 +379,10 @@
         "bytes": {
           "ZHVI.csv": 304153,
           "ZHVI.parquet": 186354
+        },
+        "sha256": {
+          "ZHVI.csv": "0c394794026c0a2b73eda2592f2d77922f0bbce9f2e9fd31d23b817c7c4cabb0",
+          "ZHVI.parquet": "3f89c7f6f881c9e0e2bdc6df8373c1d8a016c084823e8e5d198969884ac1d55d"
         }
       },
       {
@@ -393,107 +392,14 @@
         "bytes": {
           "ZHVI.csv": 291831,
           "ZHVI.parquet": 185664
+        },
+        "sha256": {
+          "ZHVI.csv": "56415929f6f8cba44c8e08b54ab0b3a203c2029c3f25f9f1090636fadcec1811",
+          "ZHVI.parquet": "a7510cc41074400c28199ab7feed934cf2f9dbff6c0c24ba08161b5fca3d41d0"
         }
       }
     ],
     "why": "Monthly home value index by state, published as CSV and Parquet in every version; the same data in two formats."
-  },
-  {
-    "ref": "bumjunkoo/us-vaccination-progress",
-    "url": "https://www.kaggle.com/datasets/bumjunkoo/us-vaccination-progress",
-    "title": "US Vaccination Progress",
-    "licence": "CC0: Public Domain",
-    "files": [
-      "us_state_vaccinations.csv"
-    ],
-    "date_column": "date",
-    "max_date_age_days": 14,
-    "current_version": 323,
-    "versions_listed": 10,
-    "largest_compared_bytes": 4919927,
-    "versions": [
-      {
-        "version": 314,
-        "created": "2026-09-27 06:27:40.807000",
-        "notes": "Automatic Update 2026-09-27",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 315,
-        "created": "2026-10-04 06:40:50.927000",
-        "notes": "Automatic Update 2026-10-04",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 316,
-        "created": "2026-10-11 06:51:07.733000",
-        "notes": "Automatic Update 2026-10-11",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 317,
-        "created": "2026-10-19 06:09:05.597000",
-        "notes": "Automatic Update 2026-10-19",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 318,
-        "created": "2026-10-26 06:19:24.820000",
-        "notes": "Automatic Update 2026-10-26",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 319,
-        "created": "2026-11-02 06:33:06.417000",
-        "notes": "Automatic Update 2026-11-02",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 320,
-        "created": "2026-11-09 06:44:08.237000",
-        "notes": "Automatic Update 2026-11-09",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 321,
-        "created": "2026-11-16 06:48:23.970000",
-        "notes": "Automatic Update 2026-11-16",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 322,
-        "created": "2026-11-23 06:58:28.463000",
-        "notes": "Automatic Update 2026-11-23",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      },
-      {
-        "version": 323,
-        "created": "2026-12-01 06:08:52.713000",
-        "notes": "Automatic Update 2026-12-01",
-        "bytes": {
-          "us_state_vaccinations.csv": 4919927
-        }
-      }
-    ],
-    "why": "State-level US vaccination counts, updated weekly; many numeric columns with gaps."
   },
   {
     "ref": "davidmarkawad/boston-crime-incident-reports",
@@ -515,6 +421,9 @@
         "notes": "Daily full refresh 2026-11-24: 970,292 rows",
         "bytes": {
           "boston_crime_all.parquet": 23021809
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "02ccb7c0f05bd76e92756e15534707e21685d92a4e6f5f77f2f1b7be1f7d632c"
         }
       },
       {
@@ -523,6 +432,9 @@
         "notes": "Daily full refresh 2026-11-25: 970,471 rows",
         "bytes": {
           "boston_crime_all.parquet": 23063439
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "57cf7d60135e7ce845c6c0afd99d867b743479ab1a86fd8f4b41ed9370682ac0"
         }
       },
       {
@@ -531,6 +443,9 @@
         "notes": "Daily full refresh 2026-11-26: 970,737 rows",
         "bytes": {
           "boston_crime_all.parquet": 23066574
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "17904e91f14d7ac5fc9719bf3c670f3f199133521615320de149d2a9b250686e"
         }
       },
       {
@@ -539,6 +454,9 @@
         "notes": "Daily full refresh 2026-11-27: 971,019 rows",
         "bytes": {
           "boston_crime_all.parquet": 23078522
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "b30c3ac94861648ae097f0bab332f8545afc5aa3e3f075e9ba0c11282deff4c4"
         }
       },
       {
@@ -547,6 +465,9 @@
         "notes": "Daily full refresh 2026-11-28: 971,199 rows",
         "bytes": {
           "boston_crime_all.parquet": 23139367
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "d5060d65f69cc805baa23840b7f4dafd6364c55b32508cfec4525f9c6250f09e"
         }
       },
       {
@@ -555,6 +476,9 @@
         "notes": "Daily full refresh 2026-11-29: 971,310 rows",
         "bytes": {
           "boston_crime_all.parquet": 23044815
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "431656df229b43dc13f35a3c5e7d3d0b17cfca73d0d10850a6ce957eff957793"
         }
       },
       {
@@ -563,6 +487,9 @@
         "notes": "Daily full refresh 2026-11-30: 971,505 rows",
         "bytes": {
           "boston_crime_all.parquet": 23042204
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "3d84178cd96cbc97b23df8a9d742f9bf79fb21cbe32d616ac7506c5d32199037"
         }
       },
       {
@@ -571,6 +498,9 @@
         "notes": "Daily full refresh 2026-12-02: 971,898 rows",
         "bytes": {
           "boston_crime_all.parquet": 23097043
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "d8a7e76406f3ebf4f97887cedafc6a251944e4e72a8ad3c4f864c2c52f2e9210"
         }
       },
       {
@@ -579,6 +509,9 @@
         "notes": "Daily full refresh 2026-12-03: 972,135 rows",
         "bytes": {
           "boston_crime_all.parquet": 23043580
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "c389edf4ef47efba6d49573b766414cf81c54660fe8aee6d40753b0142c7bb61"
         }
       },
       {
@@ -587,6 +520,9 @@
         "notes": "Daily full refresh 2026-12-04: 972,393 rows",
         "bytes": {
           "boston_crime_all.parquet": 23095692
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "3f7a3f4037415775ce33d3a598447549ac9102364f1e9e641cab0bb96fc2dad6"
         }
       }
     ],
@@ -612,6 +548,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15391375
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "326b47144a7f73109b26262661c12ea1bb2eeba193f229ff58af7bf2102671af"
         }
       },
       {
@@ -620,6 +559,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15475938
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "616e582264cd2f85f30354ed8430ba1000fb9fdef71fd4a33f3445602c91a8a7"
         }
       },
       {
@@ -628,6 +570,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15475938
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "616e582264cd2f85f30354ed8430ba1000fb9fdef71fd4a33f3445602c91a8a7"
         }
       },
       {
@@ -636,6 +581,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15475938
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "616e582264cd2f85f30354ed8430ba1000fb9fdef71fd4a33f3445602c91a8a7"
         }
       },
       {
@@ -644,6 +592,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15560319
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "942085ffb80afb5c2a2f83aec3de88bee1de6fa7fb859f797711955624e5d16b"
         }
       },
       {
@@ -652,6 +603,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15602534
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "6ed6c1663ab4d0ab7c154d9fc111d736cbd79fdc1f1612e882866d2f1c200430"
         }
       },
       {
@@ -660,6 +614,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15645204
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "a2958314204ead6fa7687c299ab6dc48528b3d0615ec5e1aa8c30eb566a85a61"
         }
       },
       {
@@ -668,6 +625,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15688640
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "f3099b9f528af672f114a1e0b32e656db9cb3b9a1129be49879221dec2b6e2d3"
         }
       },
       {
@@ -676,6 +636,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15733641
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "f40a53d63ccaf302a1674d39dcf96fa419a6c7dcb418559e78705e02bb4cf0a4"
         }
       },
       {
@@ -684,6 +647,9 @@
         "notes": "Update",
         "bytes": {
           "initial_claims_by_city_or_town.csv": 15777403
+        },
+        "sha256": {
+          "initial_claims_by_city_or_town.csv": "e32d0ed61b1753294b849a6efb5ddeb359cee8a97f9a3af17fc1beaf06a797eb"
         }
       }
     ],
@@ -709,6 +675,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1057582
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "fb7c1da6f0995e022309d544b93d4aabfa6bd8815eb2fbfe6a3e65ff605d0703"
         }
       },
       {
@@ -717,6 +686,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1069753
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "ddc85c7bb627bec5f0c88a49bdf4cb44f561afa0eec9bf0977d62457c7f9c09e"
         }
       },
       {
@@ -725,6 +697,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1057852
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "34b9cc4981bef7fe2268b15d30fea10eb6160310d96587ef3dd486126fbc6937"
         }
       },
       {
@@ -733,6 +708,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1069838
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "a93f737707f0954d616460824157287719abdef25cde62f306da7e73a7b45c15"
         }
       },
       {
@@ -741,6 +719,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1057713
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "1b0aa859b78aa2dcacdf0250dfc76436766ce0a8b9b1653925daac6bfaa116f2"
         }
       },
       {
@@ -749,6 +730,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1069799
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "56cc784b5fcc14c1636b08e64cd922c312ac358000c6f2a9d6e014057b6187cf"
         }
       },
       {
@@ -757,6 +741,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1057789
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "219bdc7835f07b7881e43851cb6d72be4ea09495d7723b389db5108c0d72a2e0"
         }
       },
       {
@@ -765,6 +752,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1069744
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "68a01dbbeda91ed1245a22f4c354f27f9f25d62011bca887cb5372d5cd982ef7"
         }
       },
       {
@@ -773,6 +763,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1057870
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "d9a0d8702df31a1d60c4030f218dafa1452d4c527ef5bc94e5a04471c722c438"
         }
       },
       {
@@ -781,6 +774,9 @@
         "notes": "Automatic Update",
         "bytes": {
           "Seattle_Combined_Tree_Point.json": 1069704
+        },
+        "sha256": {
+          "Seattle_Combined_Tree_Point.json": "08f702cdb7862a2fa46dc92d61b10d6523e58c156a06c9202628822c7e9d6e35"
         }
       }
     ],
@@ -810,6 +806,11 @@
           "data.csv": 23262,
           "data.json": 33343,
           "data.parquet": 20275
+        },
+        "sha256": {
+          "data.csv": "a13bea07a324b81dcd09edff3d49c9c6aa8635d171244cd981f2423fbf63eb39",
+          "data.json": "cd47fa3c8be1ce19ba4f105a71052b8156a0961707934efd73d6a2870da4f761",
+          "data.parquet": "e57754bae7827feab3e06aa67ac17359cd0e6727741c36804cf622268880d171"
         }
       },
       {
@@ -820,6 +821,11 @@
           "data.csv": 48768,
           "data.json": 64752,
           "data.parquet": 24151
+        },
+        "sha256": {
+          "data.csv": "2efbdbaebe0bbffe1760339e601376bcd0b66a2fa4eca87154bfc54385db49e5",
+          "data.json": "4fe0e7159d762b27f75838f8efb3e7a6281a98b7c5059e282d32049fa6ee38e3",
+          "data.parquet": "38e65efbab4d91e5a89d054d5f0effcb23276026fe156239775671692a2f53ba"
         }
       },
       {
@@ -830,6 +836,11 @@
           "data.csv": 66171,
           "data.json": 86100,
           "data.parquet": 26300
+        },
+        "sha256": {
+          "data.csv": "d50906ce9390b0bbf30f881ec7be4f5caced46a7f1561373fe530d293caef9db",
+          "data.json": "cfefe83edb6344c7ac87e08f4a6566976f67ce1c816091061e3304371a29c29f",
+          "data.parquet": "3df3f2686c4155759e0f3f07a32768b3fe849d1074b81e9fbad3b8e265cf6d83"
         }
       },
       {
@@ -840,6 +851,11 @@
           "data.csv": 62062,
           "data.json": 81010,
           "data.parquet": 25888
+        },
+        "sha256": {
+          "data.csv": "d1215b8c387eb39e4d3cd63e843b442cb5cadb161b3a2a81e6dd08b579179888",
+          "data.json": "33b7c693a563451d7ddd66ce0359f093ca49e6e9f116cace4fd33fcc8fc98f91",
+          "data.parquet": "7dfd8066130225d7df6611b25f2baa511fa3d449a441641014c9d26eabec6ee7"
         }
       },
       {
@@ -850,6 +866,11 @@
           "data.csv": 42444,
           "data.json": 56892,
           "data.parquet": 21893
+        },
+        "sha256": {
+          "data.csv": "3573e8d6c0490c3304cafa0c4b29a340f7f26583c3ccce5f9fe1bf7f37a99575",
+          "data.json": "b1c4fecac008ac007da39ba068abc43b0a6dd83757ad1fec0737f3282459e8a7",
+          "data.parquet": "29e3228ff5a4a12ba96fcc3bf7521b8389ccc6ca70176d0c88c6f57c96fc7677"
         }
       },
       {
@@ -860,6 +881,11 @@
           "data.csv": 40406,
           "data.json": 54423,
           "data.parquet": 21795
+        },
+        "sha256": {
+          "data.csv": "a17a8be442298f75eb363dff121b69d5e369db107bc27f1956e64503f1efa75d",
+          "data.json": "74689ec1bde91e5421f2f100289377ab9141056fe853b9331998ceb576757c39",
+          "data.parquet": "2dcc92be074512cb62e536b2e1475e2e869c7b5100ff6bb228a9246094a65a13"
         }
       },
       {
@@ -870,6 +896,11 @@
           "data.csv": 21891,
           "data.json": 31643,
           "data.parquet": 20315
+        },
+        "sha256": {
+          "data.csv": "d75799501b1a2ba38bbd4d780078ef95ce57122506815549fcd61af837e29ee1",
+          "data.json": "5c846cbd15f3aa16875a6561b213a793571e2f4f21ab1eb11cf5efd3902d64ca",
+          "data.parquet": "397e91417afee1eff5aa4cdc6119b3d42a2df08679fdfe4aedd82f210fce7e92"
         }
       },
       {
@@ -880,6 +911,11 @@
           "data.csv": 22615,
           "data.json": 32594,
           "data.parquet": 17835
+        },
+        "sha256": {
+          "data.csv": "ec9420fe8b728cad6b2752c45bada44a028274e97b4682750520230208c0701e",
+          "data.json": "ac86ffddf4396f5da37b8356491d827547a5d7e88d72dc0a1c11571a2d8bef24",
+          "data.parquet": "75b05b7bcbe5e8f69ca645248ae247ef5d47d4e80c89a7ccbce377ce208189a2"
         }
       },
       {
@@ -890,6 +926,11 @@
           "data.csv": 27748,
           "data.json": 38820,
           "data.parquet": 21032
+        },
+        "sha256": {
+          "data.csv": "9d342da74061b87392858ab597ddba78e23a7482271cc1b8150f6a9d5eec83db",
+          "data.json": "8ab2acc81cc2a8f6e0ecd708c00b247beb0ae31b8429445fc6bb31b187949747",
+          "data.parquet": "f2251827c437056f81fdcced033e9b540a27c825930c162a5a7f940102579a7b"
         }
       },
       {
@@ -900,6 +941,11 @@
           "data.csv": 20429,
           "data.json": 29842,
           "data.parquet": 19901
+        },
+        "sha256": {
+          "data.csv": "e476d1e18a5e73b3d598480c15e1978d65f8d38f7ddf5f292b5ec75b9224c768",
+          "data.json": "b8ca1efe2b8b196b58417774ce7bf77de6cadbcdcaa13fecc4df8d37ce5dc7de",
+          "data.parquet": "30389b294aac07ad067cbf6ac05e5aa8de190544d70d75879b71bb172ff41574"
         }
       }
     ],
@@ -925,6 +971,9 @@
         "notes": "Data to 2026-10 (50,822 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4467828
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "98c658e5ec4d4e4d26ac49e08d9745af18714299346e48e42cb0600d36c18f81"
         }
       },
       {
@@ -933,6 +982,9 @@
         "notes": "Data to 2026-10 (50,830 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4468535
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "154b3c80ed9c0942dadaa2c49c49309d19892f6b73722f804a99ea458f286ef9"
         }
       },
       {
@@ -941,6 +993,9 @@
         "notes": "Data to 2026-10 (50,830 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4468535
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "2f634b74ac954bb11ed7d294d56d2d1cac4cb7ac1ae1f59a5515dc42f2a7be7d"
         }
       },
       {
@@ -949,6 +1004,9 @@
         "notes": "Data to 2026-10 (50,830 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4468535
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "154b3c80ed9c0942dadaa2c49c49309d19892f6b73722f804a99ea458f286ef9"
         }
       },
       {
@@ -957,6 +1015,9 @@
         "notes": "Data to 2026-10 (50,830 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4468535
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "2f634b74ac954bb11ed7d294d56d2d1cac4cb7ac1ae1f59a5515dc42f2a7be7d"
         }
       },
       {
@@ -965,6 +1026,9 @@
         "notes": "Data to 2026-11 (50,831 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4468616
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "e4c339e0a6c3b937894782b3f232d7b5f38ce5734406fe7d7f33ba964d4064e6"
         }
       },
       {
@@ -973,6 +1037,9 @@
         "notes": "Data to 2026-11 (50,832 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4468686
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "0273d86d5c7525ea0485ab04996e8b10257c0474940a8f21833d375690cd10d7"
         }
       },
       {
@@ -981,6 +1048,9 @@
         "notes": "Data to 2026-11 (50,853 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4470638
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "6108ca3d5ad78a8741766754226913869bd76de13f5e3cf81ac4e3c8a7d1e0bb"
         }
       },
       {
@@ -989,6 +1059,9 @@
         "notes": "Data to 2026-11 (50,854 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4470726
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "dc5f08bdef490cdea5682a4efd7ef9f73c0c44cbcd10997f3aea4051e59a9657"
         }
       },
       {
@@ -997,107 +1070,13 @@
         "notes": "Data to 2026-11 (50,855 rows)",
         "bytes": {
           "consumer-price-index-108-countries.csv": 4470825
+        },
+        "sha256": {
+          "consumer-price-index-108-countries.csv": "3fc8a311d636bebb0cf31374ff87a7d5381317d5fa930b86320955f5d2f872c7"
         }
       }
     ],
     "why": "Monthly consumer price indices from national statistics offices; the version note states the row count, and some periods are quarterly text."
-  },
-  {
-    "ref": "fuelpriceseu/european-fuel-prices",
-    "url": "https://www.kaggle.com/datasets/fuelpriceseu/european-fuel-prices",
-    "title": "European Fuel Prices: EU Bulletin + Daily Averages",
-    "licence": "Attribution 4.0 International (CC BY 4.0)",
-    "files": [
-      "fp-d1-eu-weekly-panel.parquet"
-    ],
-    "date_column": "week",
-    "max_date_age_days": 21,
-    "current_version": 95,
-    "versions_listed": 10,
-    "largest_compared_bytes": 324083,
-    "versions": [
-      {
-        "version": 86,
-        "created": "2026-11-27 05:15:19.473000",
-        "notes": "d23: data built 2026-11-27T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 87,
-        "created": "2026-11-27 12:30:18.293000",
-        "notes": "d1: data built 2026-11-27T12:00Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 88,
-        "created": "2026-11-28 05:15:19.283000",
-        "notes": "d23: data built 2026-11-28T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 89,
-        "created": "2026-11-29 05:15:18.957000",
-        "notes": "d23: data built 2026-11-29T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 90,
-        "created": "2026-11-30 05:15:17.860000",
-        "notes": "d23: data built 2026-11-30T04:41Z (version 2026-11.3) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 91,
-        "created": "2026-12-01 05:15:19.353000",
-        "notes": "d23: data built 2026-12-01T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 92,
-        "created": "2026-12-02 05:15:16.937000",
-        "notes": "d23: data built 2026-12-02T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 93,
-        "created": "2026-12-04 05:15:18.343000",
-        "notes": "d23: data built 2026-12-04T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 324083
-        }
-      },
-      {
-        "version": 94,
-        "created": "2026-12-04 12:30:17.970000",
-        "notes": "d1: data built 2026-12-04T12:00Z (version 2026-12) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 320497
-        }
-      },
-      {
-        "version": 95,
-        "created": "2026-12-05 05:15:18.510000",
-        "notes": "d23: data built 2026-12-05T04:41Z (version 2026-12) from https://www.fuel-prices.eu/research/",
-        "bytes": {
-          "fp-d1-eu-weekly-panel.parquet": 320497
-        }
-      }
-    ],
-    "why": "Weekly EU fuel prices from the European Commission oil bulletin (set D1 only; other sets carry a source without an open licence), rebuilt about daily."
   },
   {
     "ref": "jeffreytucker701/global-earthquakes-m4-5-1990-present",
@@ -1119,6 +1098,9 @@
         "notes": "Initial release",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44065807
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "e9624c4416d95d9e42e997979ee6fcf3d69dd4935c045c3941305aab2b3017b0"
         }
       },
       {
@@ -1127,6 +1109,9 @@
         "notes": "weekly refresh 2026-10-23",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44109251
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "b38029ca9d56bf505e679438297ee52a82aa98f01f38a86923e1adfc9385466a"
         }
       },
       {
@@ -1135,6 +1120,9 @@
         "notes": "weekly refresh 2026-10-30",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44160240
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "85315298d66359d11cb7ecb0cf8a9d95efd9f89cb37d9e7f380d36d05094aac8"
         }
       },
       {
@@ -1143,6 +1131,9 @@
         "notes": "weekly refresh 2026-11-06",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44188539
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "cee94ed9a2f88d717cb6fc2263cf290c6d58cd71aac44de47568e195d4472fc8"
         }
       },
       {
@@ -1151,6 +1142,9 @@
         "notes": "weekly refresh 2026-11-13",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44228187
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "65f8206e4d40fa9c4ea3e2a694c1b96471b7fe2ce53c84e11ff319d3f47ddef9"
         }
       },
       {
@@ -1159,6 +1153,9 @@
         "notes": "weekly refresh 2026-11-20",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44262253
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "517d9279c5fa4671522a62c48c862090b78e1e78f3b7ef4d531266c808e18cda"
         }
       },
       {
@@ -1167,6 +1164,9 @@
         "notes": "weekly refresh 2026-11-27",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44288523
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "b50833ba3947653e609da574af207e26a4cb9efed0922c8e0ead9422992023e1"
         }
       },
       {
@@ -1175,107 +1175,13 @@
         "notes": "weekly refresh 2026-12-04",
         "bytes": {
           "earthquakes_m45_1990_present.csv": 44319628
+        },
+        "sha256": {
+          "earthquakes_m45_1990_present.csv": "c02d49e0c3def5c73317da33d1b24ac3b3ada2e895ec7cfee36fc6a26cea8426"
         }
       }
     ],
     "why": "USGS earthquake catalogue, magnitude 4.5 and above, refreshed weekly; older events can be revised, so rows change as well as append."
-  },
-  {
-    "ref": "ricardomattos05/jogos-do-campeonato-brasileiro",
-    "url": "https://www.kaggle.com/datasets/ricardomattos05/jogos-do-campeonato-brasileiro",
-    "title": "Brazilian Soccer Database",
-    "licence": "Attribution 4.0 International (CC BY 4.0)",
-    "files": [
-      "Data/Brasileirao_Matches.csv"
-    ],
-    "date_column": "datetime",
-    "max_date_age_days": 21,
-    "current_version": 290,
-    "versions_listed": 10,
-    "largest_compared_bytes": 295458,
-    "versions": [
-      {
-        "version": 281,
-        "created": "2026-10-01 07:36:30.783000",
-        "notes": "Automatic Update 2026-10-01",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 282,
-        "created": "2026-10-08 07:45:52.160000",
-        "notes": "Automatic Update 2026-10-08",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 283,
-        "created": "2026-10-16 07:06:55.577000",
-        "notes": "Automatic Update 2026-10-16",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 284,
-        "created": "2026-10-23 07:16:18.083000",
-        "notes": "Automatic Update 2026-10-23",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 285,
-        "created": "2026-10-30 07:30:32.340000",
-        "notes": "Automatic Update 2026-10-30",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 286,
-        "created": "2026-11-06 07:42:29.230000",
-        "notes": "Automatic Update 2026-11-06",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 287,
-        "created": "2026-11-13 07:46:50.117000",
-        "notes": "Automatic Update 2026-11-13",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 288,
-        "created": "2026-11-20 07:57:43.310000",
-        "notes": "Automatic Update 2026-11-20",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 289,
-        "created": "2026-11-28 07:05:17.353000",
-        "notes": "Automatic Update 2026-11-28",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      },
-      {
-        "version": 290,
-        "created": "2026-12-05 07:12:49.830000",
-        "notes": "Automatic Update 2026-12-05",
-        "bytes": {
-          "Data/Brasileirao_Matches.csv": 295458
-        }
-      }
-    ],
-    "why": "Brazilian football league match results, updated by a scheduled job; a sports file with scores that fill in after the match."
   },
   {
     "ref": "g0dbeast/daily-grid-demand-of-india",
@@ -1297,6 +1203,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 494396
+        },
+        "sha256": {
+          "demand_hourly.csv": "bb81201ac99e4468c1737fd1539e3d7c927fea1866281d89e2e510cc780ff7f9"
         }
       },
       {
@@ -1305,6 +1214,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 495664
+        },
+        "sha256": {
+          "demand_hourly.csv": "e3a8bca563aa303a2be0397b9f116d42d0c8ef46fc5592dde32b2efe74ff6d23"
         }
       },
       {
@@ -1313,6 +1225,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 496930
+        },
+        "sha256": {
+          "demand_hourly.csv": "b93bee4ba43ff409162a164f0cd0ffa7219a18aa4a64f84323a95caa9c727abf"
         }
       },
       {
@@ -1321,6 +1236,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 498200
+        },
+        "sha256": {
+          "demand_hourly.csv": "933f627ace14601570e172513a9372b4e742da007e0495261f10d9b3d347da10"
         }
       },
       {
@@ -1329,6 +1247,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 499469
+        },
+        "sha256": {
+          "demand_hourly.csv": "a9487b2b4804c40284bccb143d811fbda03f734840f6fbff5f66f8dfb236a288"
         }
       },
       {
@@ -1337,6 +1258,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 500736
+        },
+        "sha256": {
+          "demand_hourly.csv": "4face041d8c339417598864bb0eea42ba84835f88846ced115ae289faa337b6d"
         }
       },
       {
@@ -1345,6 +1269,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 502006
+        },
+        "sha256": {
+          "demand_hourly.csv": "651379aeb6c7715522e0835fbfcb0e7720cccedc73465f111a094eb902283125"
         }
       },
       {
@@ -1353,6 +1280,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 503276
+        },
+        "sha256": {
+          "demand_hourly.csv": "4c14e4b1916858fc3dcff521ae8d87978c927d7c25f5d1ccda3d02e69c036c83"
         }
       },
       {
@@ -1361,6 +1291,9 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 504547
+        },
+        "sha256": {
+          "demand_hourly.csv": "97b644bc8c49c246a768baaa04e26beb94f3eb5067519426479021961e735573"
         }
       },
       {
@@ -1369,9 +1302,520 @@
         "notes": "Automated daily NPP demand data update",
         "bytes": {
           "demand_hourly.csv": 505817
+        },
+        "sha256": {
+          "demand_hourly.csv": "e4deb4a9decd6811151f94093b4c155d8f612add9439f3c79b47fb345af332ef"
         }
       }
     ],
     "why": "Hourly electricity demand of India's national grid, appended by an automated job several times a day."
+  },
+  {
+    "ref": "nationaldigitalau/act-air-quality",
+    "url": "https://www.kaggle.com/datasets/nationaldigitalau/act-air-quality",
+    "title": "Air quality monitoring by hour, ACT",
+    "licence": "Attribution 4.0 International (CC BY 4.0)",
+    "files": [
+      "data.parquet"
+    ],
+    "date_column": "datetime",
+    "max_date_age_days": 21,
+    "current_version": 12,
+    "versions_listed": 10,
+    "largest_compared_bytes": 8438659,
+    "versions": [
+      {
+        "version": 3,
+        "created": "2026-10-04 16:58:00.980000",
+        "notes": "publicdata.au version 2026-10-04, https://publicdata.au/d/act-air-quality/v/2026-10-04/",
+        "bytes": {
+          "data.parquet": 7837468
+        },
+        "sha256": {
+          "data.parquet": "2ab70b5cfb0eb65445050c5a05241fc43deeada5ee64bc6dd3b3f87597225ccb"
+        }
+      },
+      {
+        "version": 4,
+        "created": "2026-10-06 00:01:34.963000",
+        "notes": "publicdata.au version 2026-10-06, https://publicdata.au/d/act-air-quality/v/2026-10-06/",
+        "bytes": {
+          "data.parquet": 7847795
+        },
+        "sha256": {
+          "data.parquet": "156dc386e7f57cbf8b728c9688c4d36046e5cb218a3c1060f1e8d00276d9b5ff"
+        }
+      },
+      {
+        "version": 5,
+        "created": "2026-10-12 22:48:15.103000",
+        "notes": "publicdata.au version 2026-10-13, https://publicdata.au/d/act-air-quality/v/2026-10-13/",
+        "bytes": {
+          "data.parquet": 8201508
+        },
+        "sha256": {
+          "data.parquet": "040ef754ec55ee6bd6b6f506c0d6d3f925c2a3d809134fbd49ffc951b504f4f8"
+        }
+      },
+      {
+        "version": 6,
+        "created": "2026-10-25 00:21:46.960000",
+        "notes": "publicdata.au version 2026-10-20, https://publicdata.au/d/act-air-quality/v/2026-10-20/",
+        "bytes": {
+          "data.parquet": 8182173
+        },
+        "sha256": {
+          "data.parquet": "670978583b03ef0a4fa9876c41f5f6a112a876004097a294a853826f5e130d3b"
+        }
+      },
+      {
+        "version": 7,
+        "created": "2026-10-27 01:01:07.150000",
+        "notes": "publicdata.au version 2026-10-27, https://publicdata.au/d/act-air-quality/v/2026-10-27/",
+        "bytes": {
+          "data.parquet": 8343320
+        },
+        "sha256": {
+          "data.parquet": "1614e49b5db6ac51bc7aada49027c6bed6cc6ae5482b324b4ac6f40b67082c55"
+        }
+      },
+      {
+        "version": 8,
+        "created": "2026-11-04 20:51:19.993000",
+        "notes": "publicdata.au version 2026-11-03, https://publicdata.au/d/act-air-quality/v/2026-11-03/",
+        "bytes": {
+          "data.parquet": 8212936
+        },
+        "sha256": {
+          "data.parquet": "fdcf9a325fccfddda7179c9673a21859483736c48099fe27a7a636843a918faa"
+        }
+      },
+      {
+        "version": 9,
+        "created": "2026-11-09 22:31:43.080000",
+        "notes": "publicdata.au version 2026-11-10, https://publicdata.au/d/act-air-quality/v/2026-11-10/",
+        "bytes": {
+          "data.parquet": 8388960
+        },
+        "sha256": {
+          "data.parquet": "34478381b384d3028e151f2057ad85ab5133fd310d92b77b656cbbb94276913d"
+        }
+      },
+      {
+        "version": 10,
+        "created": "2026-11-20 21:19:50.857000",
+        "notes": "publicdata.au version 2026-11-17, https://publicdata.au/d/act-air-quality/v/2026-11-17/",
+        "bytes": {
+          "data.parquet": 8427881
+        },
+        "sha256": {
+          "data.parquet": "a3d74db337128d9518088854e82713c4b4803e608ab6d562491e42790fbe5320"
+        }
+      },
+      {
+        "version": 11,
+        "created": "2026-11-23 23:27:59.810000",
+        "notes": "publicdata.au version 2026-11-24, https://publicdata.au/d/act-air-quality/v/2026-11-24/",
+        "bytes": {
+          "data.parquet": 8438659
+        },
+        "sha256": {
+          "data.parquet": "888ce47d6f92ae635b827c590d0af1b818ed225185f14f30338fbabe6bf4a2ab"
+        }
+      },
+      {
+        "version": 12,
+        "created": "2026-11-30 22:13:33.440000",
+        "notes": "publicdata.au version 2026-12-01, https://publicdata.au/d/act-air-quality/v/2026-12-01/",
+        "bytes": {
+          "data.parquet": 8292394
+        },
+        "sha256": {
+          "data.parquet": "a715fbab5f88ebd7385bd368d9f7bf629c389fc5267265544ce9b1b67ea73ef9"
+        }
+      }
+    ],
+    "why": "Air-quality readings from monitoring stations of the Australian Capital Territory government, republished weekly; the file grows by appended readings."
+  },
+  {
+    "ref": "belbino/global-financial-markets-dataset-2010-present",
+    "url": "https://www.kaggle.com/datasets/belbino/global-financial-markets-dataset-2010-present",
+    "title": "Global Financial Markets Dataset (2000-Present)",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "global_financial_markets_2000_Now.csv"
+    ],
+    "date_column": "date",
+    "max_date_age_days": 3,
+    "current_version": 247,
+    "versions_listed": 10,
+    "largest_compared_bytes": 15709562,
+    "versions": [
+      {
+        "version": 238,
+        "created": "2026-11-25 19:01:20.963000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15688894
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "0474a0805d54ff5c5cb37aa33da38cba9bf0d942dc00489737acfd2197dd6536"
+        }
+      },
+      {
+        "version": 239,
+        "created": "2026-11-26 18:59:38.430000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15691745
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "b7f0be90cb34c630c41683845b6e274c2e4125408e55c6ed506bec9817256082"
+        }
+      },
+      {
+        "version": 240,
+        "created": "2026-11-27 18:55:45.203000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15693820
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "ea4b9855745616b5e192050629d4225f910e5df997d93aa5944395d3885c8b27"
+        }
+      },
+      {
+        "version": 241,
+        "created": "2026-11-28 19:18:56.420000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15696682
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "f49d0a5da009bb8026833626127300187dd05863509b45be2612c983afe15732"
+        }
+      },
+      {
+        "version": 242,
+        "created": "2026-11-29 19:03:57.987000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15697416
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "76ad57e4201ed2779141593adc5e78aaec9e23384e14a8cb78bc47d66c976ce7"
+        }
+      },
+      {
+        "version": 243,
+        "created": "2026-11-30 18:42:27.980000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15698156
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "12e617c5896c3e853527751b35e361f2a73019861e22ded90ac0c50132d85cb3"
+        }
+      },
+      {
+        "version": 244,
+        "created": "2026-12-01 18:54:57.840000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15701014
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "d29b879e7ee10de464b6c583222392548c4ca11d5e80c90e232ec899d505b84b"
+        }
+      },
+      {
+        "version": 245,
+        "created": "2026-12-02 18:57:24.997000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15703864
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "c4bc7aab4ee8ed5f22b9ae95b04db7193b66744bd58d82435c151783a2c2bd15"
+        }
+      },
+      {
+        "version": 246,
+        "created": "2026-12-03 18:58:00.077000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15706704
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "b9c4b3e44fffea8a0ba5798566d9e35df549524a55f77d0b9f49dc87d3f8f9fc"
+        }
+      },
+      {
+        "version": 247,
+        "created": "2026-12-04 18:52:01.690000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15709562
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "611726a512df20248141b7e9453c2cb78833dc58f7601748e1189081b6098ef0"
+        }
+      }
+    ],
+    "why": "Daily open, high, low, close and volume for 34 indices, cryptocurrencies, commodities and currency pairs, rebuilt daily."
+  },
+  {
+    "ref": "canerkonuk/steam-current-player-counts",
+    "url": "https://www.kaggle.com/datasets/canerkonuk/steam-current-player-counts",
+    "title": "Steam Current Player Counts - Daily Update",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "steam_current_player_counts.parquet"
+    ],
+    "date_column": null,
+    "max_date_age_days": null,
+    "current_version": 147,
+    "versions_listed": 10,
+    "largest_compared_bytes": 143879,
+    "versions": [
+      {
+        "version": 138,
+        "created": "2026-11-24 18:00:47.097000",
+        "notes": "Added Steam current player counts for 2026-11-24",
+        "bytes": {
+          "steam_current_player_counts.parquet": 129434
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "6c8cd7dc4157ee23d945ce393dbe76287c8a16c43b02b9287e6b6a39c7b75c12"
+        }
+      },
+      {
+        "version": 139,
+        "created": "2026-11-25 18:00:44.183000",
+        "notes": "Added Steam current player counts for 2026-11-25",
+        "bytes": {
+          "steam_current_player_counts.parquet": 130335
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "4eb9d6da1a8f8eefde99ee33cc0a1a56fa3c87c957a0611161b4dfe7c475f468"
+        }
+      },
+      {
+        "version": 140,
+        "created": "2026-11-26 18:00:29.043000",
+        "notes": "Added Steam current player counts for 2026-11-26",
+        "bytes": {
+          "steam_current_player_counts.parquet": 131220
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "973cfe92e1cb9457f85bed194676ce47cb3ac8ab6644d4907e50f50862cafa12"
+        }
+      },
+      {
+        "version": 141,
+        "created": "2026-11-27 18:00:27.767000",
+        "notes": "Added Steam current player counts for 2026-11-27",
+        "bytes": {
+          "steam_current_player_counts.parquet": 132095
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "6e87e1ad11cb1a08db8fc755aa2eb200ef8144e2c410b2ffbf6db5663a05f46b"
+        }
+      },
+      {
+        "version": 142,
+        "created": "2026-11-28 18:00:31.103000",
+        "notes": "Added Steam current player counts for 2026-11-28",
+        "bytes": {
+          "steam_current_player_counts.parquet": 132983
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "27fe95b7f8764acac500c2ba5bd655958d16ac4f8b626ef1ae2cc7cbc007d57e"
+        }
+      },
+      {
+        "version": 143,
+        "created": "2026-11-29 18:00:26.103000",
+        "notes": "Added Steam current player counts for 2026-11-29",
+        "bytes": {
+          "steam_current_player_counts.parquet": 133874
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "0762542c88da119021cfdc3cb92ea9c1792516639e2bf1591014fc9f175432ef"
+        }
+      },
+      {
+        "version": 144,
+        "created": "2026-11-30 18:00:27.860000",
+        "notes": "Added Steam current player counts for 2026-11-30",
+        "bytes": {
+          "steam_current_player_counts.parquet": 140995
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "bf94eccdff33893c19b16f623a9969ef6a62de2cfbb6f49be1553cda88e9e36d"
+        }
+      },
+      {
+        "version": 145,
+        "created": "2026-12-01 18:00:44.937000",
+        "notes": "Added Steam current player counts for 2026-12-01",
+        "bytes": {
+          "steam_current_player_counts.parquet": 141934
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "fea6ae44cdae274bcd6f5b67735f6dc44b2c9cb8874ea48d9579c0883d3e131a"
+        }
+      },
+      {
+        "version": 146,
+        "created": "2026-12-02 22:43:33.197000",
+        "notes": "Added Steam current player counts for 2026-12-02",
+        "bytes": {
+          "steam_current_player_counts.parquet": 142840
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "c2fdd61ff7276918c0e900758bf87df3ec623e429ebd2e7492e07bfe50c2792f"
+        }
+      },
+      {
+        "version": 147,
+        "created": "2026-12-04 21:02:23.200000",
+        "notes": "Added Steam current player counts for 2026-12-04",
+        "bytes": {
+          "steam_current_player_counts.parquet": 143879
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "4cacdfddf63737b0da16309b0bdbbe109c30fba98f27087bafb8ae0cf643953b"
+        }
+      }
+    ],
+    "why": "Snapshots of current player counts for the most played Steam games, one added per version; every column is stored as text."
+  },
+  {
+    "ref": "sumitrodatta/nba-aba-baa-stats",
+    "url": "https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats",
+    "title": "NBA Stats (1947-present)",
+    "licence": "CC0: Public Domain",
+    "files": [
+      "Advanced.csv"
+    ],
+    "date_column": null,
+    "max_date_age_days": null,
+    "current_version": 58,
+    "versions_listed": 10,
+    "largest_compared_bytes": 4697831,
+    "versions": [
+      {
+        "version": 48,
+        "created": "2025-07-10 13:53:09.177000",
+        "notes": "Update 2025-07-10 (replace generated player ids with BBRef slugs)",
+        "bytes": {
+          "Advanced.csv": 4525235
+        },
+        "sha256": {
+          "Advanced.csv": "288493ec7f60174ee706fe733ee06278f9d03afe6f38da70b00b5d8a17ff4e3b"
+        }
+      },
+      {
+        "version": 49,
+        "created": "2025-11-01 14:32:52.427000",
+        "notes": "Update 2025-11-01",
+        "bytes": {
+          "Advanced.csv": 4582772
+        },
+        "sha256": {
+          "Advanced.csv": "2f225ff2c0d0b0859eccc5916763d6f806c07e77390b5607f33faf10ba86c1d7"
+        }
+      },
+      {
+        "version": 50,
+        "created": "2025-12-01 20:49:44.550000",
+        "notes": "Update 2025-12-01",
+        "bytes": {
+          "Advanced.csv": 4593700
+        },
+        "sha256": {
+          "Advanced.csv": "b4f71986d22eb70cd0a0eb65f44de9484a110f2f965c9bfdddcee3b0ea855797"
+        }
+      },
+      {
+        "version": 52,
+        "created": "2026-01-01 16:10:31.393000",
+        "notes": "Update 2026-01-01",
+        "bytes": {
+          "Advanced.csv": 4597325
+        },
+        "sha256": {
+          "Advanced.csv": "c03066937ca886bf5dd3d5b1c83eea74d2db003b275e3b976e85812b0ebef0cc"
+        }
+      },
+      {
+        "version": 53,
+        "created": "2026-02-01 21:02:55.490000",
+        "notes": "Update 2026-02-01",
+        "bytes": {
+          "Advanced.csv": 4600702
+        },
+        "sha256": {
+          "Advanced.csv": "fea90f4b321446b5b1349a08f7d9ad88d4ee9377743e755358516d0c3e416c7b"
+        }
+      },
+      {
+        "version": 54,
+        "created": "2026-03-01 14:11:46.220000",
+        "notes": "Update 2026-03-01 (with 2025 awards update)",
+        "bytes": {
+          "Advanced.csv": 4620098
+        },
+        "sha256": {
+          "Advanced.csv": "ff8714b9fab02687db8492dbada2ffd5eb0671575e5b6ac96e06737d2c03439e"
+        }
+      },
+      {
+        "version": 55,
+        "created": "2026-04-01 10:26:29.047000",
+        "notes": "Update 2026-04-01",
+        "bytes": {
+          "Advanced.csv": 4627264
+        },
+        "sha256": {
+          "Advanced.csv": "b755101275eaf8dabdbde7efc2ebd318dc33bf41ceaf063db48b452d35b31034"
+        }
+      },
+      {
+        "version": 56,
+        "created": "2026-04-13 13:41:55.827000",
+        "notes": "Update 2026-04-13 (end of 2026 season)",
+        "bytes": {
+          "Advanced.csv": 4629394
+        },
+        "sha256": {
+          "Advanced.csv": "e1616ffe7759c22b014cbbb7c7ce10a591615e7ef1e08cc0dba4d2a02872948d"
+        }
+      },
+      {
+        "version": 57,
+        "created": "2026-11-01 19:34:02.123000",
+        "notes": "Update 2026-11-01",
+        "bytes": {
+          "Advanced.csv": 4688879
+        },
+        "sha256": {
+          "Advanced.csv": "bae5d07639311301353f18abcde1b2582d21b0caed394a04fbe7a3b253277002"
+        }
+      },
+      {
+        "version": 58,
+        "created": "2026-12-01 11:17:13.203000",
+        "notes": "Update 2026-12-01",
+        "bytes": {
+          "Advanced.csv": 4697831
+        },
+        "sha256": {
+          "Advanced.csv": "e84b8ac8ddb8ab75395bef890a73bb9dc8e27f56bcebb713b785818e50114fbb"
+        }
+      }
+    ],
+    "why": "Advanced player statistics per season for the NBA and its predecessors, updated monthly during a season; a sports table whose current-season rows are revised in place."
   }
 ]

@@ -21,13 +21,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import re
 from datetime import date
 from pathlib import Path
 
 import duckdb
 from dataprof import ProfileReport
-from run import REPORTS, RESULTS, ROOT, fetch, load_rows
+from run import POLICY, REPORTS, ROOT, fetch, load_rows
 
 OUT = ROOT / "results" / "confirmations.csv"
 FIELDS = [
@@ -68,7 +69,8 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dataset", action="append")
     args = parser.parse_args()
-    rows = [r for r in load_rows().values() if r["verdict"] in ("fail", "inconclusive")]
+    rows = [r for r in load_rows().values()
+            if r["verdict"] in ("fail", "inconclusive") or r["type_changes"]]  # fmt: skip
     if args.dataset:
         rows = [r for r in rows if r["dataset"] in args.dataset]
     con = duckdb.connect()
@@ -97,6 +99,15 @@ def main() -> None:
                 d_old, d_new = prof(rep_old)[col]["null_count"], prof(rep_new)[col]["null_count"]
                 same = (q_new - q_old) == (d_new - d_old)
                 outcome = "refuted" if q_new <= q_old else ("confirmed" if same else "mismatch")
+            elif check == "max_null_percentage_increase":
+                limit = json.loads(POLICY.read_text(encoding="utf-8"))["max_null_percentage_increase"]
+                limit = limit.get(col, limit.get("*", 0)) if isinstance(limit, dict) else limit
+                sql = f"SELECT 100.0 * count(*) FILTER (WHERE {null_predicate(col)}) / count(*) FROM {src_old}"
+                q_old, q_new = scalar(con, sql), scalar(con, sql.replace(src_old, src_new))
+                q_old, q_new = round(q_old, 2), round(q_new, 2)
+                d_old, d_new = prof(rep_old)[col]["null_percentage"], prof(rep_new)[col]["null_percentage"]
+                same = abs((q_new - q_old) - (d_new - d_old)) < 0.011
+                outcome = "refuted" if q_new - q_old <= limit else ("confirmed" if same else "mismatch")
             elif check in ("max_row_count_drop", "max_row_count_growth"):
                 sql = f"SELECT count(*) FROM {src_old}"
                 q_old, q_new = scalar(con, sql), scalar(con, sql.replace(src_old, src_new))

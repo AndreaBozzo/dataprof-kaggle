@@ -34,25 +34,11 @@ SELECTION = [
         "why": "Daily prices for the S&P 500 constituents in one wide table (about 2,500 columns, header rows inside the data); the largest file of the set.",
     },
     {
-        "ref": "pienik/unemployment-in-canada-by-province-1976-present",
-        "files": ["Unemployment_Canada_1976_present.csv"],
-        "date_column": "REF_DATE",
-        "max_date_age_days": 75,
-        "why": "Monthly labour-force statistics by province, sex and age group; a public-sector series with a year-month text date.",
-    },
-    {
         "ref": "robikscube/zillow-home-value-index",
         "files": ["ZHVI.csv", "ZHVI.parquet"],
         "date_column": None,
         "max_date_age_days": None,
         "why": "Monthly home value index by state, published as CSV and Parquet in every version; the same data in two formats.",
-    },
-    {
-        "ref": "bumjunkoo/us-vaccination-progress",
-        "files": ["us_state_vaccinations.csv"],
-        "date_column": "date",
-        "max_date_age_days": 14,
-        "why": "State-level US vaccination counts, updated weekly; many numeric columns with gaps.",
     },
     {
         "ref": "davidmarkawad/boston-crime-incident-reports",
@@ -90,25 +76,11 @@ SELECTION = [
         "why": "Monthly consumer price indices from national statistics offices; the version note states the row count, and some periods are quarterly text.",
     },
     {
-        "ref": "fuelpriceseu/european-fuel-prices",
-        "files": ["fp-d1-eu-weekly-panel.parquet"],
-        "date_column": "week",
-        "max_date_age_days": 21,
-        "why": "Weekly EU fuel prices from the European Commission oil bulletin (set D1 only; other sets carry a source without an open licence), rebuilt about daily.",
-    },
-    {
         "ref": "jeffreytucker701/global-earthquakes-m4-5-1990-present",
         "files": ["earthquakes_m45_1990_present.csv"],
         "date_column": "time",
         "max_date_age_days": 14,
         "why": "USGS earthquake catalogue, magnitude 4.5 and above, refreshed weekly; older events can be revised, so rows change as well as append.",
-    },
-    {
-        "ref": "ricardomattos05/jogos-do-campeonato-brasileiro",
-        "files": ["Data/Brasileirao_Matches.csv"],
-        "date_column": "datetime",
-        "max_date_age_days": 21,
-        "why": "Brazilian football league match results, updated by a scheduled job; a sports file with scores that fill in after the match.",
     },
     {
         "ref": "g0dbeast/daily-grid-demand-of-india",
@@ -117,10 +89,41 @@ SELECTION = [
         "max_date_age_days": 3,
         "why": "Hourly electricity demand of India's national grid, appended by an automated job several times a day.",
     },
+    {
+        "ref": "nationaldigitalau/act-air-quality",
+        "files": ["data.parquet"],
+        "date_column": "datetime",
+        "max_date_age_days": 21,
+        "why": "Air-quality readings from monitoring stations of the Australian Capital Territory government, republished weekly; the file grows by appended readings.",
+    },
+    {
+        "ref": "belbino/global-financial-markets-dataset-2010-present",
+        "files": ["global_financial_markets_2000_Now.csv"],
+        "date_column": "date",
+        "max_date_age_days": 3,
+        "why": "Daily open, high, low, close and volume for 34 indices, cryptocurrencies, commodities and currency pairs, rebuilt daily.",
+    },
+    {
+        "ref": "canerkonuk/steam-current-player-counts",
+        "files": ["steam_current_player_counts.parquet"],
+        "date_column": None,
+        "max_date_age_days": None,
+        "why": "Snapshots of current player counts for the most played Steam games, one added per version; every column is stored as text.",
+    },
+    {
+        "ref": "sumitrodatta/nba-aba-baa-stats",
+        "files": ["Advanced.csv"],
+        "date_column": None,
+        "max_date_age_days": None,
+        "why": "Advanced player statistics per season for the NBA and its predecessors, updated monthly during a season; a sports table whose current-season rows are revised in place.",
+    },
 ]
 
 
 def main() -> None:
+    target = Path(__file__).resolve().parent.parent / "datasets.json"
+    previous = json.loads(target.read_text(encoding="utf-8")) if target.exists() else []
+    kept = {(d["ref"], v["version"]): v["sha256"] for d in previous for v in d["versions"] if "sha256" in v}
     out = []
     for sel in SELECTION:
         info = dataset_info(sel["ref"])
@@ -138,6 +141,9 @@ def main() -> None:
                     "bytes": {f: listed[f] for f in sel["files"]},
                 }
             )
+            sha = kept.get((sel["ref"], v["version"]))
+            if sha and set(sha) == set(sel["files"]):
+                versions[-1]["sha256"] = sha
         total = max(sum(v["bytes"].values()) for v in versions)
         out.append(
             {

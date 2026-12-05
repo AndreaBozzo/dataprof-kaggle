@@ -79,3 +79,7 @@ the rerun will be labelled as a separate result.
   (empty or blank, `null` and `nan` in any case, `NA`, `N/A`, `n/a`, `#N/A`,
   `\N`, `None`) so counts are comparable. Run it from the repository root:
   `uv run python src/confirm.py`.
+- `hash_versions.py` downloads the compared files of every listed version and
+  records their SHA-256 in `datasets.json` (`versions[].sha256`). It prints the
+  number of version pairs whose bytes differ, which is how static feeds were
+  found and replaced.
