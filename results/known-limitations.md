@@ -6,10 +6,10 @@ These are documented behaviours, not defects.
 
 `pandas.read_csv` reads a CSV whose header repeats a name (it renames the
 repeats `Close.1`, `Close.2`). `profile_file` raises `ValueError` and
-profiles nothing. The S&P 500 dataset of the study
-(`yash16jr/s-and-p500-daily-update-dataset`) is such a file: a yfinance
+profiles nothing. The S&P 500 dataset first chosen for the study
+(`yash16jr/s-and-p500-daily-update-dataset`, dropped for this reason) is such a file: a yfinance
 export with about 2,500 columns named `Close`, `High`, `Low`, `Open` and
-`Volume`, once per ticker, followed by a row of tickers. This is a documented refusal, not a defect. It is listed because the study cannot profile that file without a rewrite step.
+`Volume`, once per ticker, followed by a row of tickers. This is a documented refusal, not a defect. It is listed because the study cannot profile such a file without a rewrite step.
 
 ```python
 import pandas as pd

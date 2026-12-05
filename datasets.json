@@ -127,131 +127,131 @@
     "why": "Hourly Spanish regulated electricity price, rebuilt daily; a price series with a fixed start whose end should advance each day."
   },
   {
-    "ref": "yash16jr/s-and-p500-daily-update-dataset",
-    "url": "https://www.kaggle.com/datasets/yash16jr/s-and-p500-daily-update-dataset",
-    "title": "S&P500 All assets- Daily Updated dataset",
+    "ref": "dsfoxx/humans-top",
+    "url": "https://www.kaggle.com/datasets/dsfoxx/humans-top",
+    "title": "humans.top — LIVE ranking of influential people",
     "licence": "CC0: Public Domain",
     "files": [
-      "SnP_daily_update.csv"
+      "humans-rank-history.jsonl"
     ],
-    "date_column": null,
-    "max_date_age_days": null,
-    "current_version": 678,
+    "date_column": "date",
+    "max_date_age_days": 3,
+    "current_version": 211,
     "versions_listed": 10,
-    "largest_compared_bytes": 162803978,
+    "largest_compared_bytes": 1726630,
     "versions": [
       {
-        "version": 669,
-        "created": "2026-11-26 05:16:57.157000",
-        "notes": "Automatic Update",
+        "version": 202,
+        "created": "2026-11-19 05:22:13.373000",
+        "notes": "dataset refresh 2026-11-19T05:21:24Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162723018
+          "humans-rank-history.jsonl": 1617658
         },
         "sha256": {
-          "SnP_daily_update.csv": "700dd6345a9f6429050084e18ea8702d7053d27919b39238db54cef9504021d3"
+          "humans-rank-history.jsonl": "ce98e8a3632629b5d5ccd565b48aae0b9b6c0381f1a26f4eba6f544e9f84bc6e"
         }
       },
       {
-        "version": 670,
-        "created": "2026-11-27 05:26:55.163000",
-        "notes": "Automatic Update",
+        "version": 203,
+        "created": "2026-11-20 05:22:41",
+        "notes": "dataset refresh 2026-11-20T05:22:20Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162720084
+          "humans-rank-history.jsonl": 1629766
         },
         "sha256": {
-          "SnP_daily_update.csv": "f9b99435e6a52810c0fe306ea76775e03939c94b5c4c4c58a78eda198b79a352"
+          "humans-rank-history.jsonl": "79e8343a78fb445cc1d0224e8aa26cfcfaa1ddeb44e880aa56683de32c36d6b4"
         }
       },
       {
-        "version": 671,
-        "created": "2026-11-28 05:38:44.910000",
-        "notes": "Automatic Update",
+        "version": 204,
+        "created": "2026-11-21 05:25:06.813000",
+        "notes": "dataset refresh 2026-11-21T05:24:48Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162758204
+          "humans-rank-history.jsonl": 1641874
         },
         "sha256": {
-          "SnP_daily_update.csv": "e76ce5800433c73bc0530471740f5b2842a97668b89c8aafbb33996924f5ff7e"
+          "humans-rank-history.jsonl": "31b6109ded4cc21fd9ec686b9427b86dff81c65b8af9c63b689ef29f19702405"
         }
       },
       {
-        "version": 672,
-        "created": "2026-11-29 05:10:58.183000",
-        "notes": "Automatic Update",
+        "version": 205,
+        "created": "2026-11-29 05:27:43.713000",
+        "notes": "dataset refresh 2026-11-29T05:27:24Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162758155
+          "humans-rank-history.jsonl": 1653982
         },
         "sha256": {
-          "SnP_daily_update.csv": "3b60c1df6d9022ba79b1cb8f514c046ccd370890246b59a0f5b7ab7766494d16"
+          "humans-rank-history.jsonl": "3964dfee5e495a5acfb06a33937ec45dff64137b8ae68c6176f55a2420671c23"
         }
       },
       {
-        "version": 673,
-        "created": "2026-11-30 05:27:37.770000",
-        "notes": "Automatic Update",
+        "version": 206,
+        "created": "2026-11-30 05:26:29.217000",
+        "notes": "dataset refresh 2026-11-30T05:26:10Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162759559
+          "humans-rank-history.jsonl": 1666090
         },
         "sha256": {
-          "SnP_daily_update.csv": "6622efffeedb50336c5d0ec82dc6107098d86119debaff4061b1d80cc27768b1"
+          "humans-rank-history.jsonl": "1de514d37b94f7ad110fcb717cdbb3bbb1a456c34efe3f97d83196f43234fb5d"
         }
       },
       {
-        "version": 674,
-        "created": "2026-12-01 05:42:11.697000",
-        "notes": "Automatic Update",
+        "version": 207,
+        "created": "2026-12-01 05:31:24.203000",
+        "notes": "dataset refresh 2026-12-01T05:31:05Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162803978
+          "humans-rank-history.jsonl": 1678198
         },
         "sha256": {
-          "SnP_daily_update.csv": "9ff798b3c099ff8983b1a936d9f0818bee11bd688d08d4f435545e57f81ab7f4"
+          "humans-rank-history.jsonl": "db38d418972756b43555d485c1b1a32550409e6b047d0fe751c9f5c1264490de"
         }
       },
       {
-        "version": 675,
-        "created": "2026-12-02 05:21:34.707000",
-        "notes": "Automatic Update",
+        "version": 208,
+        "created": "2026-12-02 05:26:54.150000",
+        "notes": "dataset refresh 2026-12-02T05:26:35Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162530638
+          "humans-rank-history.jsonl": 1690306
         },
         "sha256": {
-          "SnP_daily_update.csv": "f8f281ac99735fd4fc41e8e3f9fffd649753b8432153a58ac75c84a1f5f22f3c"
+          "humans-rank-history.jsonl": "62e60ac9b0ed5cd9ba0ef65cfb3ef3b572343747dc57239ed9d8b617a5a522c2"
         }
       },
       {
-        "version": 676,
-        "created": "2026-12-03 05:21:26.153000",
-        "notes": "Automatic Update",
+        "version": 209,
+        "created": "2026-12-03 05:17:48.343000",
+        "notes": "dataset refresh 2026-12-03T05:17:28Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162562020
+          "humans-rank-history.jsonl": 1702414
         },
         "sha256": {
-          "SnP_daily_update.csv": "dfcc888956506399c1ca2dc1ba554a3104c1802821f4fe97d33d2a068f66037b"
+          "humans-rank-history.jsonl": "6383ccddd9bf98393cad283c5cba223d6694908f75aeb9755b28781c6910db85"
         }
       },
       {
-        "version": 677,
-        "created": "2026-12-04 05:25:50.470000",
-        "notes": "Automatic Update",
+        "version": 210,
+        "created": "2026-12-04 05:30:04.630000",
+        "notes": "dataset refresh 2026-12-04T05:29:45Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162279344
+          "humans-rank-history.jsonl": 1714522
         },
         "sha256": {
-          "SnP_daily_update.csv": "425896c93c5f0a91aff4296d23d8ba77843a537a918fc23fc6ed2ef7bcecc83c"
+          "humans-rank-history.jsonl": "629b24d01d0199966ea12318154c67b3faecbf67a716c12a2995d5e4d6423cdb"
         }
       },
       {
-        "version": 678,
-        "created": "2026-12-05 05:40:32.660000",
-        "notes": "Automatic Update",
+        "version": 211,
+        "created": "2026-12-05 05:30:51.567000",
+        "notes": "dataset refresh 2026-12-05T05:30:32Z (220 rows)",
         "bytes": {
-          "SnP_daily_update.csv": 162326505
+          "humans-rank-history.jsonl": 1726630
         },
         "sha256": {
-          "SnP_daily_update.csv": "fe924bd718233f333e54cf7d9ef1aef68b850cd9cf841478fa7a36f4664a0a0e"
+          "humans-rank-history.jsonl": "a63a7ed3ebc309c9772edde4fdebb1b6e7eecbdef89d4a40f7d136177907cf08"
         }
       }
     ],
-    "why": "Daily prices for the S&P 500 constituents in one wide table (about 2,500 columns, header rows inside the data); the largest file of the set."
+    "why": "Daily rank history of a public ranking of notable people, published as JSON Lines (the only JSONL file of the set); a refreshed ranking that is rewritten each day."
   },
   {
     "ref": "robikscube/zillow-home-value-index",

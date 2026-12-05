@@ -27,11 +27,11 @@ SELECTION = [
         "why": "Hourly Spanish regulated electricity price, rebuilt daily; a price series with a fixed start whose end should advance each day.",
     },
     {
-        "ref": "yash16jr/s-and-p500-daily-update-dataset",
-        "files": ["SnP_daily_update.csv"],
-        "date_column": None,
-        "max_date_age_days": None,
-        "why": "Daily prices for the S&P 500 constituents in one wide table (about 2,500 columns, header rows inside the data); the largest file of the set.",
+        "ref": "dsfoxx/humans-top",
+        "files": ["humans-rank-history.jsonl"],
+        "date_column": "date",
+        "max_date_age_days": 3,
+        "why": "Daily rank history of a public ranking of notable people, published as JSON Lines (the only JSONL file of the set); a refreshed ranking that is rewritten each day.",
     },
     {
         "ref": "robikscube/zillow-home-value-index",
