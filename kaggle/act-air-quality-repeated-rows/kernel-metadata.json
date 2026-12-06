@@ -1,0 +1,17 @@
+{
+  "id": "andreabozzo/act-air-quality-repeated-rows",
+  "title": "ACT air quality: repeated rows",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "nationaldigitalau/act-air-quality"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

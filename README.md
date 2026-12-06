@@ -24,6 +24,12 @@ reproduced by a DuckDB query (82 of 82).
 The full write-up is [results/findings.md](results/findings.md). The three
 clearest findings each have a notebook in [notebooks/](notebooks/).
 
+Two of them are also public Kaggle notebooks, attached to their datasets:
+[pvpc-es: daily versions repeat one file](https://www.kaggle.com/code/andreabozzo/pvpc-es-daily-versions-repeat-one-file)
+and
+[ACT air quality: repeated rows](https://www.kaggle.com/code/andreabozzo/act-air-quality-repeated-rows).
+Their source is in [kaggle/](kaggle/) (`python kaggle/build.py` writes them).
+
 ## What is in this repository
 
 | Path | Content |
