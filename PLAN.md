@@ -71,8 +71,28 @@ data/                   downloads, git-ignored
 1. **Selection.** Search Kaggle for candidates, record each with its versions,
    file names, sizes and licence in `datasets.json`. Stop for review.
 2. **Harness.** Download, profile, check and tabulate one dataset end to end.
-3. **Run.** All datasets; confirm every failed check by hand.
-4. **Write-up.** Findings, defects, and two or three notebooks.
+3. **Run.** All datasets; confirm every failed check by hand. Done: 161 pairs
+   on dataprof 0.15.0, all 82 failed checks confirmed
+   (`results/versions.csv`, `results/confirmations.csv`).
+4. **Write-up.** Findings, defects, and three notebooks. Done:
+   `results/findings.md`, `results/dataprof-defects.md`,
+   `results/known-limitations.md` and
+   - `notebooks/01-pvpc-es-republished-file.ipynb`
+   - `notebooks/02-boston-crime-empty-columns.ipynb`
+   - `notebooks/03-act-air-quality-duplicate-rows.ipynb`
 
-The first two stages run on the dataprof development build; stages 3 and 4
-on the pinned 0.15.0 release once it is published.
+The first two stages ran on the dataprof development build; stages 3 and 4 on
+the pinned 0.15.0 release. The first run on 0.14.1 (12 pairs) is kept apart in
+`results/0.14.1/`.
+
+## Running the notebooks
+
+Each notebook downloads the dataset versions it names with `kagglehub`
+(Kaggle credentials as `kagglehub` reads them), profiles them with dataprof
+0.15.0, runs the check and a DuckDB query, and compares the verdicts with
+`results/versions.csv`. They print counts, verdicts and aggregates only. From
+the repository root:
+
+```
+uv run --with jupyterlab jupyter lab notebooks/
+```
