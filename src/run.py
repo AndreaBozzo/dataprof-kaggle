@@ -39,7 +39,11 @@ from dataprof import ProfileReport, profile_file  # noqa: E402
 DATASETS = ROOT / "datasets.json"
 POLICY = ROOT / "policies" / "version-change.json"
 RESULTS = ROOT / "results" / "versions.csv"
-REPORTS = ROOT / "data" / "reports"
+# Reports are cached per dataprof release: a report written by another release
+# is never reused as a baseline.
+REPORTS = ROOT / "data" / "reports" / dataprof.__version__
+
+VALID_TYPES = {"string", "identifier", "integer", "float", "date", "boolean", "nested"}
 
 COLUMNS = [
     "dataset",
@@ -61,6 +65,8 @@ COLUMNS = [
     "failed_checks",
     "inconclusive_checks",
     "type_changes",
+    "types_declared",
+    "types_not_declared",
     "date_age_days",
     "note_new",
     "note_mentions_change",
@@ -125,11 +131,30 @@ def duplicate_rows(report: ProfileReport) -> int | None:
     return report.to_dict()["quality"]["uniqueness"]["duplicate_rows"]
 
 
-def check_pair(ds: dict, old: ProfileReport, new: ProfileReport):
+def declared_types(old: ProfileReport) -> tuple[dict[str, str], list[str]]:
+    """The type each column of the baseline was inferred as, as the `column_types`
+    policy of the pair, and the columns left out as `name:type`. A column with
+    no non-null value in the baseline establishes no type (`all_null`), and a
+    type outside the policy's vocabulary cannot be declared (see
+    policies/README.md)."""
+    declared, left_out = {}, []
+    for c in old.to_dict()["columns"]:
+        if c["null_count"] >= c["total_count"]:
+            left_out.append(f"{c['name']}:all_null")
+        elif c["data_type"] not in VALID_TYPES:
+            left_out.append(f"{c['name']}:{c['data_type']}")
+        else:
+            declared[c["name"]] = c["data_type"]
+    return declared, left_out
+
+
+def check_pair(ds: dict, old: ProfileReport, new: ProfileReport, types: dict[str, str]):
     policy = json.loads(POLICY.read_text(encoding="utf-8"))
     # Whole-row duplicates the baseline already had are not a change: the
     # allowance is the baseline's own count (see policies/README.md).
     policy["max_duplicate_rows"] = duplicate_rows(old) or 0
+    # Each column keeps the type the baseline inferred (0.15 `column_types`).
+    policy["column_types"] = types
     if ds["date_column"]:
         policy["max_date_age"] = {ds["date_column"]: ds["max_date_age_days"]}
     return new.check(**policy, baseline=old)
@@ -190,7 +215,9 @@ def run_pair(ds: dict, file: str, old: dict, new: dict) -> dict:
             duplicate_rows_old=duplicate_rows(rep_old),
             duplicate_rows_new=duplicate_rows(rep_new),
         )
-        row.update(summarise(check_pair(ds, rep_old, rep_new)))
+        types, left_out = declared_types(rep_old)
+        row.update(types_declared=len(types), types_not_declared=";".join(left_out))
+        row.update(summarise(check_pair(ds, rep_old, rep_new, types)))
     except Exception as exc:  # recorded, not hidden: the pair is retried next run
         row["verdict"] = "error"
         row["error"] = f"{type(exc).__name__}: {exc}"[:300].replace("\n", " ")

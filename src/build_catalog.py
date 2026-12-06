@@ -124,6 +124,7 @@ def main() -> None:
     target = Path(__file__).resolve().parent.parent / "datasets.json"
     previous = json.loads(target.read_text(encoding="utf-8")) if target.exists() else []
     kept = {(d["ref"], v["version"]): v["sha256"] for d in previous for v in d["versions"] if "sha256" in v}
+    earlier = {d["ref"]: d["versions"] for d in previous}
     out = []
     for sel in SELECTION:
         info = dataset_info(sel["ref"])
@@ -144,6 +145,12 @@ def main() -> None:
             sha = kept.get((sel["ref"], v["version"]))
             if sha and set(sha) == set(sel["files"]):
                 versions[-1]["sha256"] = sha
+        # The API lists the 10 newest versions only. A version listed by an
+        # earlier run and now older than that window stays in the catalog, so
+        # a pair already profiled can be rerun on another dataprof release.
+        listed_now = {v["version"] for v in versions}
+        versions += [v for v in earlier.get(sel["ref"], []) if v["version"] not in listed_now]
+        versions.sort(key=lambda v: v["version"])
         total = max(sum(v["bytes"].values()) for v in versions)
         out.append(
             {

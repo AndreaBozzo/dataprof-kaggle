@@ -9,8 +9,8 @@
     ],
     "date_column": "Timestamp",
     "max_date_age_days": 3,
-    "current_version": 1396,
-    "versions_listed": 10,
+    "current_version": 1397,
+    "versions_listed": 11,
     "largest_compared_bytes": 2172584,
     "versions": [
       {
@@ -122,6 +122,17 @@
         "sha256": {
           "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
         }
+      },
+      {
+        "version": 1397,
+        "created": "2026-12-05 19:12:54.777000",
+        "notes": "Automatic Update 2026-12-05",
+        "bytes": {
+          "pvpc.csv": 2172584
+        },
+        "sha256": {
+          "pvpc.csv": "0e9f2e547d02c2413368ab851d3f45213e17451f6ba824f96b2bdc546d6a4c40"
+        }
       }
     ],
     "why": "Hourly Spanish regulated electricity price, rebuilt daily; a price series with a fixed start whose end should advance each day."
@@ -136,9 +147,9 @@
     ],
     "date_column": "date",
     "max_date_age_days": 3,
-    "current_version": 211,
-    "versions_listed": 10,
-    "largest_compared_bytes": 1726630,
+    "current_version": 212,
+    "versions_listed": 11,
+    "largest_compared_bytes": 1738683,
     "versions": [
       {
         "version": 202,
@@ -248,6 +259,17 @@
         },
         "sha256": {
           "humans-rank-history.jsonl": "a63a7ed3ebc309c9772edde4fdebb1b6e7eecbdef89d4a40f7d136177907cf08"
+        }
+      },
+      {
+        "version": 212,
+        "created": "2026-12-06 05:20:58.873000",
+        "notes": "dataset refresh 2026-12-06T05:20:37Z (219 rows)",
+        "bytes": {
+          "humans-rank-history.jsonl": 1738683
+        },
+        "sha256": {
+          "humans-rank-history.jsonl": "83ee21ab6349e1825ba52ed7c310d8c9941a70cad9adbd6463aeac166614cac6"
         }
       }
     ],
@@ -411,8 +433,8 @@
     ],
     "date_column": "OCCURRED_ON_DATE",
     "max_date_age_days": 7,
-    "current_version": 128,
-    "versions_listed": 10,
+    "current_version": 129,
+    "versions_listed": 11,
     "largest_compared_bytes": 23139367,
     "versions": [
       {
@@ -523,6 +545,17 @@
         },
         "sha256": {
           "boston_crime_all.parquet": "3f7a3f4037415775ce33d3a598447549ac9102364f1e9e641cab0bb96fc2dad6"
+        }
+      },
+      {
+        "version": 129,
+        "created": "2026-12-05 23:49:20.267000",
+        "notes": "Daily full refresh 2026-12-05: 972,639 rows",
+        "bytes": {
+          "boston_crime_all.parquet": 23094129
+        },
+        "sha256": {
+          "boston_crime_all.parquet": "25b2e7a8b572054ae0afe26e175add339cb6ac450a418ae93e89837efba6c9a2"
         }
       }
     ],
@@ -794,8 +827,8 @@
     ],
     "date_column": null,
     "max_date_age_days": null,
-    "current_version": 49,
-    "versions_listed": 10,
+    "current_version": 50,
+    "versions_listed": 11,
     "largest_compared_bytes": 178571,
     "versions": [
       {
@@ -946,6 +979,21 @@
           "data.csv": "e476d1e18a5e73b3d598480c15e1978d65f8d38f7ddf5f292b5ec75b9224c768",
           "data.json": "b8ca1efe2b8b196b58417774ce7bf77de6cadbcdcaa13fecc4df8d37ce5dc7de",
           "data.parquet": "30389b294aac07ad067cbf6ac05e5aa8de190544d70d75879b71bb172ff41574"
+        }
+      },
+      {
+        "version": 50,
+        "created": "2026-12-05 21:22:55.257000",
+        "notes": "publicdata.au version 2026-12-06, https://publicdata.au/d/qld-bushfire-incidents-current/v/2026-12-06/",
+        "bytes": {
+          "data.csv": 32216,
+          "data.json": 44365,
+          "data.parquet": 20809
+        },
+        "sha256": {
+          "data.csv": "c50cf2300c2bf101e31ef1b88d1fdabc9d043cba37dd9c88cf594e2013180d0e",
+          "data.json": "07affdf13ac39ab9a1c754f29f5caaff79f7eecada8789152580d7df41fa2f69",
+          "data.parquet": "d422398016942b666ee55497f6e9099641b230555ebd8067b2d32eb838938837"
         }
       }
     ],
@@ -1193,9 +1241,9 @@
     ],
     "date_column": "timestamp",
     "max_date_age_days": 3,
-    "current_version": 86,
-    "versions_listed": 10,
-    "largest_compared_bytes": 505817,
+    "current_version": 88,
+    "versions_listed": 12,
+    "largest_compared_bytes": 507982,
     "versions": [
       {
         "version": 77,
@@ -1305,6 +1353,28 @@
         },
         "sha256": {
           "demand_hourly.csv": "e4deb4a9decd6811151f94093b4c155d8f612add9439f3c79b47fb345af332ef"
+        }
+      },
+      {
+        "version": 87,
+        "created": "2026-12-05 12:57:44.947000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 506928
+        },
+        "sha256": {
+          "demand_hourly.csv": "c1ef277adb252a921e9c37b2ae1ebf3005aad5c842a29bc9a2b4027aa07bbfdd"
+        }
+      },
+      {
+        "version": 88,
+        "created": "2026-12-06 10:26:54.987000",
+        "notes": "Automated daily NPP demand data update",
+        "bytes": {
+          "demand_hourly.csv": 507982
+        },
+        "sha256": {
+          "demand_hourly.csv": "8b89d1e0752e37b2a7cb5159725dd31ed0c6ac717ac227758e82e84ab3699882"
         }
       }
     ],
@@ -1447,9 +1517,9 @@
     ],
     "date_column": "date",
     "max_date_age_days": 3,
-    "current_version": 247,
-    "versions_listed": 10,
-    "largest_compared_bytes": 15709562,
+    "current_version": 248,
+    "versions_listed": 11,
+    "largest_compared_bytes": 15712418,
     "versions": [
       {
         "version": 238,
@@ -1560,6 +1630,17 @@
         "sha256": {
           "global_financial_markets_2000_Now.csv": "611726a512df20248141b7e9453c2cb78833dc58f7601748e1189081b6098ef0"
         }
+      },
+      {
+        "version": 248,
+        "created": "2026-12-05 18:48:43.623000",
+        "notes": "Automatic Update",
+        "bytes": {
+          "global_financial_markets_2000_Now.csv": 15712418
+        },
+        "sha256": {
+          "global_financial_markets_2000_Now.csv": "92f2742f0c0560a7d64c6ca8b71d3acc518bf3e11465342754e4e245811a0839"
+        }
       }
     ],
     "why": "Daily open, high, low, close and volume for 34 indices, cryptocurrencies, commodities and currency pairs, rebuilt daily."
@@ -1574,9 +1655,9 @@
     ],
     "date_column": null,
     "max_date_age_days": null,
-    "current_version": 147,
-    "versions_listed": 10,
-    "largest_compared_bytes": 143879,
+    "current_version": 148,
+    "versions_listed": 11,
+    "largest_compared_bytes": 144776,
     "versions": [
       {
         "version": 138,
@@ -1686,6 +1767,17 @@
         },
         "sha256": {
           "steam_current_player_counts.parquet": "4cacdfddf63737b0da16309b0bdbbe109c30fba98f27087bafb8ae0cf643953b"
+        }
+      },
+      {
+        "version": 148,
+        "created": "2026-12-05 20:50:19.700000",
+        "notes": "Added Steam current player counts for 2026-12-05",
+        "bytes": {
+          "steam_current_player_counts.parquet": 144776
+        },
+        "sha256": {
+          "steam_current_player_counts.parquet": "7612d2b3791d7ccd4fdd03b5ea585067c68f4525666232b1c8021362afbeac48"
         }
       }
     ],

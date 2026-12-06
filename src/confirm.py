@@ -10,9 +10,16 @@ reports in data/reports/). Outcome per check:
   not_run     no query for this input (for example JSON), or a column that
               cannot be read the same way
 
-The diagnostic `column_type_changed` is confirmed the same way as a failure.
+The 0.15 check `column_type` (declared type, see policies/README.md) and the
+diagnostic `column_type_changed` are confirmed by classifying the values of the
+column in both versions with a query: boolean (true/false), date (ISO date or
+timestamp), integer (digits only), float (numbers, at least one not an
+integer) or string (anything else, or a mix). The check is confirmed when the
+query's class matches dataprof's type on both sides and differs between them,
+and refuted when the query's class on the new version still fits the declared
+type.
 Output: results/confirmations.csv, one row per failed check or type change,
-with the SQL that was run on the old version.
+with the SQL that was run on the old version and the release that produced it.
 
 Usage: uv run python src/confirm.py [--dataset owner/name]
 """
@@ -34,6 +41,7 @@ OUT = ROOT / "results" / "confirmations.csv"
 FIELDS = [
     "dataset", "file", "version_old", "version_new", "check", "column",
     "dataprof_old", "dataprof_new", "query_old", "query_new", "outcome", "sql",
+    "dataprof_version",
 ]  # fmt: skip
 
 NULL_TOKENS = "('NA', 'N/A', 'n/a', '#N/A', '\\N', 'None')"
@@ -61,6 +69,36 @@ def null_predicate(col: str) -> str:
     )
 
 
+def value_class_sql(col: str, src: str) -> str:
+    """One row: the number of non-null values and how many read as boolean,
+    date, integer and number (a number includes the integers)."""
+    c = f'trim(CAST("{col}" AS VARCHAR))'
+    return (
+        f"SELECT count(*), "
+        f"count(*) FILTER (WHERE lower({c}) IN ('true', 'false')), "
+        f"count(*) FILTER (WHERE regexp_matches({c}, '^[0-9]{{4}}-[0-9]{{2}}-[0-9]{{2}}([ T].*)?$') "
+        f"AND try_cast({c} AS TIMESTAMP) IS NOT NULL), "
+        f"count(*) FILTER (WHERE regexp_matches({c}, '^[+-]?[0-9]+$')), "
+        f"count(*) FILTER (WHERE regexp_matches({c}, '^[+-]?([0-9]+[.]?[0-9]*|[.][0-9]+)([eE][+-]?[0-9]+)?$')) "
+        f"FROM {src} WHERE NOT {null_predicate(col)}"
+    )
+
+
+def value_class(con, col: str, src: str) -> str:
+    n, booleans, dates, integers, numbers = con.execute(value_class_sql(col, src)).fetchone()
+    if n == 0:
+        return "none"
+    for name, count in (("boolean", booleans), ("date", dates), ("integer", integers), ("float", numbers)):
+        if count == n:
+            return name
+    return "string"
+
+
+def fits(declared: str, observed: str) -> bool:
+    """A declared type accepts the observed one; `string` also accepts `identifier`."""
+    return declared == observed or (declared == "string" and observed == "identifier")
+
+
 def scalar(con, sql: str):
     return con.execute(sql).fetchone()[0]
 
@@ -84,13 +122,16 @@ def main() -> None:
         prof = lambda rep: {c["name"]: c for c in rep["columns"]}  # noqa: E731
         items = [(c.split(":", 1)[0], c.split(":", 1)[1] if ":" in c else "")
                  for c in filter(None, r["failed_checks"].split(";"))]  # fmt: skip
+        failed_types = {col for check, col in items if check == "column_type"}
         items += [("column_type_changed", t.split(":", 1)[0])
-                  for t in filter(None, r["type_changes"].split(";"))]  # fmt: skip
+                  for t in filter(None, r["type_changes"].split(";"))
+                  if t.split(":", 1)[0] not in failed_types]  # fmt: skip
         for check, col in items:
             row = dict.fromkeys(FIELDS, "")
             row.update(dataset=ds, file=file, version_old=vo, version_new=vn, check=check, column=col)
             if src_old is None:
                 row["outcome"] = "not_run"
+                row["dataprof_version"] = r["dataprof_version"]
                 out.append(row)
                 continue
             if check == "max_null_count_increase":
@@ -134,17 +175,21 @@ def main() -> None:
                 q_old, q_new = col in names_old, col in names_new
                 d_old, d_new = col in prof(rep_old), col in prof(rep_new)
                 outcome = "confirmed" if (q_old, q_new) == (d_old, d_new) and q_old != q_new else "refuted"
-            elif check == "column_type_changed":
-                # values that are not numbers: a type flip float<->string shows as a count moving off zero
-                c = f'CAST("{col}" AS VARCHAR)'
-                sql = (f'SELECT count(*) FROM {src_old} WHERE NOT {null_predicate(col)} '
-                       f'AND try_cast({c} AS DOUBLE) IS NULL')  # fmt: skip
-                q_old, q_new = scalar(con, sql), scalar(con, sql.replace(src_old, src_new))
+            elif check in ("column_type", "column_type_changed"):
+                sql = value_class_sql(col, src_old)
+                q_old, q_new = value_class(con, col, src_old), value_class(con, col, src_new)
                 d_old, d_new = prof(rep_old)[col]["data_type"], prof(rep_new)[col]["data_type"]
-                flipped = (q_old == 0) != (q_new == 0)
-                outcome = "confirmed" if flipped and d_old != d_new else "refuted"
+                if d_old == "identifier" or d_new == "identifier":
+                    outcome = "not_run"  # no hand rule for what dataprof calls an identifier
+                elif fits(d_old, q_new):
+                    outcome = "refuted"
+                elif (q_old, q_new) == (d_old, d_new) and q_old != q_new:
+                    outcome = "confirmed"
+                else:
+                    outcome = "mismatch"
             else:
                 outcome, sql, q_old, q_new, d_old, d_new = "not_run", "", "", "", "", ""
+            row["dataprof_version"] = r["dataprof_version"]
             row.update(dataprof_old=d_old, dataprof_new=d_new, query_old=q_old, query_new=q_new,
                        outcome=outcome, sql=sql.replace("\n", " ").replace(ROOT.as_posix() + "/", ""))  # fmt: skip
             out.append(row)
