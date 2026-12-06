@@ -81,8 +81,8 @@ data/                   downloads, git-ignored
    - `notebooks/02-boston-crime-empty-columns.ipynb`
    - `notebooks/03-act-air-quality-duplicate-rows.ipynb`
 
-The first two stages ran on the dataprof development build; stages 3 and 4 on
-the pinned 0.15.0 release. The first run on 0.14.1 (12 pairs) is kept apart in
+The first two stages ran on dataprof 0.14.1; stages 3 and 4 on the pinned
+0.15.0 release. The first run on 0.14.1 (12 pairs) is kept apart in
 `results/0.14.1/`.
 
 ## Running the notebooks
