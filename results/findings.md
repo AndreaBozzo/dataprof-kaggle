@@ -1,20 +1,64 @@
 # Findings
 
-Observations about the published files, from dataprof 0.15.0 and a DuckDB
-query on the downloaded versions. They state what the files hold, not why.
-Dataset notes are quoted from the Kaggle version notes. The first run, on
-dataprof 0.14.1, is kept in `results/0.14.1/`; "Changes from 0.14.1 to 0.15.0"
-at the end says what moved.
+How public Kaggle datasets change between versions, measured with dataprof.
+Each version of a file is profiled and checked against the version before it,
+the way a pipeline would check a new batch against the last one it accepted.
+The questions, the method and the scope are in [PLAN.md](../PLAN.md); the
+policy applied to every dataset is in [policies/README.md](../policies/README.md).
+
+The repository stores no Kaggle data. Every number below can be reproduced by
+downloading the named dataset versions with `kagglehub` and running the query
+shown, or the notebook that goes with the finding.
+
+## Summary
+
+- **Selection.** 14 datasets, 17 file series, 161 pairs of consecutive
+  versions, published between October and December 2026. The datasets were
+  picked because they update often and have a tabular file in every version, so
+  the rates below describe this selection, not Kaggle.
+- **Run.** dataprof 0.15.0 gave 119 pass, 42 fail, 0 inconclusive, 0 error. All
+  82 failed checks were reproduced by a DuckDB query (82 confirmed, 0 refuted).
+- **19 of the 119 passes check nothing.** Two JSON series put their records
+  under a key and dataprof profiles each file as one row (see "Where dataprof
+  fell short"). The real comparison covers 142 pairs.
+- **Failures are concentrated.** The 42 failing pairs come from four datasets:
+  pvpc-es (10), Queensland bushfire incidents (20, the same data as CSV and as
+  Parquet), Massachusetts unemployment claims (8) and ACT air quality (4). The
+  other ten datasets, 94 pairs with a real check, never failed.
+- **No version note mentions the change.** All 42 failing pairs carry a note
+  that reads "Update", "Automatic Update <date>" or a portal version label. No
+  note of the 161 contains any word about nulls, types, columns, duplicates,
+  corrections or changes.
+- **Three findings have notebooks:** a daily feed that republishes one file
+  (pvpc-es), columns that are empty in the newest rows (Boston crime), and
+  repeated rows that join a file over time (ACT air quality).
+
+## First result: dataprof 0.14.1, 12 pairs
+
+The first run used dataprof 0.14.1 on 12 pairs: pvpc-es (3 pairs) and Boston
+crime (9 pairs). It is kept in `results/0.14.1/` and is not mixed with the
+results below.
+
+- 9 pass, 3 fail. The three failures are `max_date_age` on pvpc-es, the same
+  stale file as in finding 2.
+- 0.14.1 had no rule that fails on a column type change. A type change appeared
+  as a `column_type_changed` diagnostic that did not move the verdict. The run
+  recorded four of them on the Boston `REPORTING_AREA` column, and the
+  confirmation query refuted all four: the column holds 17 zero-padded values
+  such as `000`, and 0.14.1 typed it `float` or `string` depending on where
+  those values sat in the file. That is a dataprof defect, reproduced on
+  synthetic rows (`results/dataprof-defects.md`, defect 1), and it is fixed in
+  0.15.0.
+- The run found no other defect in 0.14.1: no crash, and of the 7 checks a
+  query could verify, 3 were confirmed and the 4 refuted ones are that defect.
+
+## Main result: dataprof 0.15.0, 161 pairs
 
 Run: 161 version pairs of 17 file series from 14 datasets, checked with
-`policies/version-change.json` plus a per-pair `column_types`
-(`policies/README.md`). Verdicts: 119 pass, 42 fail, 0 inconclusive, 0 error.
-All 82 failed checks were reproduced by a DuckDB query
-(`results/confirmations.csv`: 82 confirmed, 0 refuted, 0 mismatch). The Kaggle
-version note of each of the 42 failing pairs was read by hand: all say only
-"Update", "Automatic Update <date>" or "publicdata.au version <date>" with a
-link, and none mentions the change (`note_mentions_change` is `no` for those
-rows and left empty for passing pairs).
+`policies/version-change.json` plus a per-pair `column_types` rule built from
+the older version. Each version is profiled with its Kaggle publication date as
+the reference date, so a date check is judged as of the day the version
+appeared.
 
 | Dataset | File | Pairs | Fail | Failed checks (count) |
 | --- | --- | --- | --- | --- |
@@ -25,45 +69,131 @@ rows and left empty for passing pairs).
 | nationaldigitalau/act-air-quality | data.parquet | 9 | 4 | max_duplicate_rows (4) |
 | other 12 file series | | 113 | 0 | none |
 
-The 113 passing pairs of the other series include 19 that prove nothing: the
-Seattle tree file (9 pairs) and the Queensland `data.json` (10 pairs) are
-profiled as one row each (`results/known-limitations.md`), so every check
-compares one row with one row.
+The 113 passing pairs of the last row include the 19 one-row JSON pairs: the
+Seattle tree file (9 pairs) and the Queensland `data.json` (10 pairs).
 
-Cross-check of the profiles themselves: for every downloaded version of the
-157 files that are not one-record JSON, a DuckDB `count(*)` and the count of
-whole-row duplicates (`count(*)` minus `count(DISTINCT *)`, every CSV column
-read as text) equal dataprof's `rows` and `duplicate_rows`. No difference.
+Cross-check of the profiles: for every downloaded version of the 157 files that
+are not one-record JSON, a DuckDB `count(*)` and the count of whole-row
+duplicates (`count(*)` minus `count(DISTINCT *)`, every CSV column read as text)
+equal dataprof's `rows` and `duplicate_rows`. No difference.
 
-## 1. Boston crime: four columns are empty in the newest rows
+### How often a new version changed
+
+Over the 142 pairs whose profile means something. A pair is counted once per
+file, so the Queensland data (CSV and Parquet) and the Zillow data (CSV and
+Parquet) each count twice.
+
+| Change between two consecutive versions | Pairs | Datasets | Where |
+| --- | --- | --- | --- |
+| Fewer rows than the version before | 10 | 1 | Queensland bushfire (5 pairs, in both files) |
+| Rows up by more than 10 percent | 8 | 1 | Queensland bushfire (4 pairs, in both files) |
+| A column's null share up by more than 1 point | 14 | 1 | Queensland bushfire (7 pairs, in both files) |
+| A column's inferred type changed | 4 | 1 | Queensland bushfire (2 pairs, in both files) |
+| A column added or removed | 0 | 0 | |
+| Whole-row duplicates increased | 4 | 1 | ACT air quality |
+| Newest date older than the feed's allowance | 18 | 2 | pvpc-es (10), Massachusetts claims (8) |
+| File byte-identical to the version before | 12 | 2 | pvpc-es (10), Massachusetts claims (2) |
+
+Read with these limits:
+
+- The Queensland file is the current list of incidents, 14 to 45 rows. Rows go
+  up and down with the incidents, and one row moves a column's null share by 2
+  to 7 points. Its row and null failures are real, and they say little about
+  datasets of ordinary size (finding 4).
+- Without the Queensland pairs, 122 pairs remain. None dropped rows, none
+  added a null share above one point, none changed a type or a column. 107 grew
+  and 15 kept the same row count (12 of those byte-identical, 3 from the CPI
+  file with the same count and different bytes).
+- The date check applies to the 8 datasets that have a date column (76 pairs).
+  18 pairs failed it. Only the pvpc-es pairs and two Massachusetts pairs are
+  versions that did not advance. The other six Massachusetts failures are a
+  steady lag of 16 days against an allowance of 14, which measures how the
+  allowance was set (finding 3).
+- The allowances come from one policy and are round numbers, not tuned per
+  dataset. A looser or stricter policy moves the counts above, and
+  `results/versions.csv` holds the raw numbers for it.
+- dataprof's `max_row_count_drop` of 0 flags any loss. The only dataset that
+  lost rows is Queensland.
+
+So in this selection, a new version of a daily or weekly feed almost always
+adds rows and keeps its columns and types. The changes a pipeline needs to
+catch are of three kinds: a version that republishes the same data, columns
+that stop being filled, and rows that repeat.
+
+### Do the version notes mention the change?
+
+The note of each of the 42 failing pairs was read by hand. All 42 say only
+"Update", "Automatic Update <date>" or "publicdata.au version <date>" with a
+link, and none mentions the change: `note_mentions_change` is `no` for these
+rows and empty for the passing pairs, which were not read one by one. A
+keyword scan of all 161 notes (null, empty, missing, stale, duplicate, type,
+schema, column, dropped, removed, fix, correct, bug, change) matches none of
+them. Three datasets state a row total in the note (Boston crime, the CPI file,
+humans-top), which describes the size and not a change.
+
+Most notes are generated by the publishing script (a date or a label). A note
+cannot be relied on to say that a file was republished unchanged, that a column
+went empty or that rows repeat.
+
+### Where dataprof fell short
+
+- **One defect, fixed.** On 0.14.1 a column's type depended on where a single
+  zero-padded value sat. It produced the four refuted type diagnostics of the
+  first run. Rechecked on 0.15.0, it no longer reproduces
+  (`results/dataprof-defects.md`).
+- **No new defect on 0.15.0.** 0 errors in 161 pairs, no refused file among the
+  selected ones, and every number a query could check matched.
+- **JSON with records under a key reads as one row.** A JSON file shaped
+  `{"publicdata": ..., "records": [...]}` and a GeoJSON `FeatureCollection`
+  profile as one row with nested columns. This affects the Queensland
+  `data.json` (10 pairs) and the Seattle tree file (9 pairs), so their 19
+  passes check nothing. The CSV and Parquet files of the same Queensland
+  dataset give the real counts. This is documented behaviour, listed in
+  `results/known-limitations.md`; the missing signal is tracked in
+  [dataprof#1513](https://github.com/AndreaBozzo/dataprof/issues/1513).
+- **A CSV with repeated header names is refused.** The S&P 500 daily dataset
+  first chosen for the study (a yfinance export with about 2,500 columns named
+  `Close`, `High`, `Low`, `Open` and `Volume`) raised `ValueError`, and was
+  replaced by a JSON Lines dataset. Documented refusal, also in
+  `results/known-limitations.md`.
+
+## Findings in detail
+
+Observations about the published files, from dataprof 0.15.0 and a DuckDB query
+on the downloaded versions. They state what the files hold, not why. Findings
+1, 2 and 5 have a notebook in `notebooks/` that downloads the versions, profiles
+them, runs the check and the query, and compares with `results/versions.csv`.
+
+### 1. Boston crime: four columns are empty in the newest rows
 
 Dataset `davidmarkawad/boston-crime-incident-reports`, file
-`boston_crime_all.parquet`, versions 119 to 128 (9 pairs) plus earlier
-versions downloaded by number.
+`boston_crime_all.parquet`, versions 119 to 129 (10 pairs, daily) plus earlier
+versions downloaded by number (80, 90, 95, 98, 100, 110, 115, 118). Notebook:
+[02-boston-crime-empty-columns](../notebooks/02-boston-crime-empty-columns.ipynb).
 
-- `OFFENSE_CODE_GROUP` and `UCR_PART`: in versions 119 and 128 the newest row
+- `OFFENSE_CODE_GROUP` and `UCR_PART`: in every checked version the newest row
   with a value has `OCCURRED_ON_DATE` 2018-12-31 23:45. Every row dated 2019 or
   later is null in both columns (100.0 percent null in each of 2022, 2023, 2024,
   2025 and 2026). This is older than the listed versions, so it is not a change
   between them.
-- `Lat` and `Long`: in each checked version from 98 to 128 (98, 100, 110, 115, 118, 119, 128) the newest row with a value has
-  `OCCURRED_ON_DATE` 2026-10-28 00:45, and every later row is null (5,760 rows
-  dated after that moment in version 119, none with a value). In version 90
-  (newest row 2026-10-24) and version 80 (newest row 2026-10-14) the newest rows
-  have values. Version 95 (newest row 2026-10-29) is the first checked version
-  whose newest rows are null. The onset lies between versions 90 and 95
-  (versions 91 to 94 were not downloaded).
-- Rows added between version 119 and version 128, taken as incident numbers
-  present in 128 and absent in 119: 2,101 rows, dated 2024-10-25 to
-  2026-12-02. All 2,101 are null in `OFFENSE_CODE_GROUP` and `UCR_PART`, and
-  2,099 are null in `Lat` and `Long`.
-- Effect on the check: each version adds about 0.01 to 0.04 percent of rows,
-  all null in these columns, so the null share of `Lat` rose by at most 0.04
-  points per version. That is below the 1 point allowed by
-  `max_null_percentage_increase` (see `policies/README.md`), so no pair fails.
-  The stricter `max_null_count_increase` of 0 failed all nine (tried in the first run, on 0.14.1).
-
-Queries (DuckDB, `p` is the version file):
+- `Lat` and `Long`: in each checked version from 98 to 129 the newest row with a
+  value has `OCCURRED_ON_DATE` 2026-10-28 00:45, and every later row is null
+  (5,760 rows dated after that moment in version 119, none with a value). In
+  version 90 (newest row 2026-10-24) and version 80 (newest row 2026-10-14) the
+  newest rows have values. Version 95 (newest row 2026-10-29) is the first
+  checked version whose newest rows are null. The onset lies between versions 90
+  and 95 (versions 91 to 94 were not downloaded).
+- Rows added between version 119 and version 129, taken as incident numbers
+  present in 129 and absent in 119: 2,347 rows, dated 2024-10-25 to
+  2026-12-03. All 2,347 are null in `OFFENSE_CODE_GROUP` and `UCR_PART`, and
+  2,345 are null in `Lat` and `Long`.
+- Effect on the check: each version adds 0.01 to 0.04 percent of rows, all null
+  in these columns, so the null share of `Lat` rose by at most 0.04 points per
+  version. That is below the 1 point allowed by `max_null_percentage_increase`,
+  so no pair fails. The stricter `max_null_count_increase` of 0 failed all nine
+  pairs of the first run, and on the pair 128 to 129 it fails six columns: four
+  by the 246 added rows and two by 2 and 3 nulls.
+- A pipeline using the study's policy sees a pass on every version.
 
 ```sql
 -- newest row with a value, per column
@@ -84,14 +214,15 @@ FROM read_parquet(p) WHERE OCCURRED_ON_DATE >= '2022-01-01' GROUP BY 1 ORDER BY 
 SELECT count(*), min(OCCURRED_ON_DATE), max(OCCURRED_ON_DATE),
        count(*) FILTER (WHERE OFFENSE_CODE_GROUP IS NULL), count(*) FILTER (WHERE UCR_PART IS NULL),
        count(*) FILTER (WHERE Lat IS NULL), count(*) FILTER (WHERE Long IS NULL)
-FROM read_parquet(p128)
+FROM read_parquet(p129)
 WHERE INCIDENT_NUMBER NOT IN (SELECT INCIDENT_NUMBER FROM read_parquet(p119));
 ```
 
-## 2. pvpc-es: eleven versions, one file
+### 2. pvpc-es: eleven versions, one file
 
 Dataset `sdelquin/pvpc-es`, file `pvpc.csv`, the eleven versions 1387 to 1397
-(published 2026-11-25 to 2026-12-05).
+(published 2026-11-25 to 2026-12-05). Notebook:
+[01-pvpc-es-republished-file](../notebooks/01-pvpc-es-republished-file.ipynb).
 
 - The SHA-256 of the file is the same in all eleven versions (`datasets.json`).
 - Versions 1387 and 1397 both hold 77,904 rows, with `Timestamp` from
@@ -102,16 +233,18 @@ Dataset `sdelquin/pvpc-es`, file `pvpc.csv`, the eleven versions 1387 to 1397
   reproduces them (`results/confirmations.csv`, outcome `confirmed`).
 - The version notes read "Automatic Update" followed by the date, for every
   version.
+- A pipeline gating on rows, columns, nulls or duplicates passes all ten pairs.
+  Only a rule on the age of the newest date fails.
 
 ```sql
 SELECT min(Timestamp), max(Timestamp), count(*)
 FROM read_csv(p, header = true, all_varchar = true);
 ```
 
-pvpc-es is kept in the dataset list as the example of a feed that publishes
-on schedule without advancing; the other datasets were chosen for changing.
+pvpc-es is kept in the dataset list as the example of a feed that publishes on
+schedule without advancing; the other datasets were chosen for changing.
 
-## 3. Massachusetts unemployment claims: two weeks republished, then two weeks at once
+### 3. Massachusetts unemployment claims: two weeks republished, then two weeks at once
 
 Dataset `adamtbradley/massachusetts-unemployment-claims-data`, file
 `initial_claims_by_city_or_town.csv`, versions 52 to 61 (published weekly,
@@ -135,7 +268,7 @@ SELECT max(try_cast("Week-Ending Date" AS TIMESTAMP)), count(*)
 FROM read_csv(p, header = true, all_varchar = true, sample_size = -1);
 ```
 
-## 4. Queensland bushfire incidents: a live list, so row counts and null shares swing
+### 4. Queensland bushfire incidents: a live list, so row counts and null shares swing
 
 Dataset `nationaldigitalau/qld-bushfire-incidents-current`, files `data.csv`
 and `data.parquet`, versions 40 to 50 (2026-11-24 to 2026-12-06). The two files
@@ -150,7 +283,8 @@ fail the same checks on every pair (10 of 10 pairs each).
   `max_null_percentage_increase` 19 times: for instance `cross_street` goes from
   46.43 to 66.67 percent null in the pair 45 to 46 (query and dataprof agree).
   The nulls are in the files; the small row count makes each of them a large
-  share.
+  share. This is noise from the list's size and is not
+  used as a finding.
 - `item_time_utc` holds a compact UTC timestamp, `YYYYMMDDHHMMSS`, and some
   rows carry fractional seconds (a dot and up to six more digits). In versions
   45 to 50 dataprof types the column `float` when at least one value has a
@@ -171,10 +305,12 @@ FROM read_csv(p, header = true, all_varchar = true, sample_size = -1);
 -- version 46: 15, 14, 1   version 47: 16, 16, 0   version 48: 19, 17, 2
 ```
 
-## 5. ACT air quality: repeated rows join the file
+### 5. ACT air quality: repeated rows join the file
 
-Dataset `nationaldigitalau/act-air-quality`, file `data.parquet`, versions 3
-to 12 (weekly, 2026-10-06 to 2026-12-01).
+Dataset `nationaldigitalau/act-air-quality`, file `data.parquet`, versions 3 to
+12 (weekly, 2026-10-04 to 2026-11-30). Notebook:
+[03-act-air-quality-duplicate-rows](../notebooks/03-act-air-quality-duplicate-rows.ipynb),
+which covers versions 4 to 10.
 
 - Whole-row duplicates grow from 36 in version 4 to 96 (version 5), 171
   (version 6), 174 (version 9) and 182 (version 10), and stay at 182 in the
@@ -183,6 +319,8 @@ to 12 (weekly, 2026-10-06 to 2026-12-01).
   `count(*) - count(DISTINCT *)`.
 - The repeated rows added are 60, 75, 3 and 8, in versions that added 524, 563,
   510 and 498 rows.
+- In version 10 the 182 surplus copies sit at three stations (Monash 62, Civic
+  60, Florey 60) and are readings dated 2026-08-06 to 2026-11-13.
 - The version notes read "publicdata.au version <date>" with a link.
 
 ```sql
@@ -216,3 +354,21 @@ same 12 pairs plus 149 more, so the comparison is on those 12.
 - The two limitations of 0.14.1 (a CSV with repeated header names is refused;
   a JSON file with records under a key profiles as one row) are unchanged on
   0.15.0.
+
+## Limits of the study
+
+- 14 datasets chosen for frequent updates, not a sample of Kaggle. The counts
+  describe these feeds.
+- One policy for every dataset. Thresholds (0 percent row loss, 10 percent
+  growth, 1 point of null share, a date allowance per cadence) are round
+  numbers. `results/versions.csv` keeps the raw numbers so another threshold can
+  be applied.
+- The Kaggle API lists the 10 newest versions of a dataset, so older versions
+  are not compared and their notes are not available. The Boston onset between
+  versions 90 and 95 was not narrowed, because versions 91 to 94 were not
+  downloaded.
+- A failed check is a finding only if a query reproduces it. The queries read
+  the same files, so they confirm what dataprof measured and not whether the
+  publisher meant it.
+- The study does not say why a file changed. Causes (a script that stopped
+  matching, a portal change, a bug in a join) are not visible in the files.
