@@ -1,6 +1,8 @@
-# Known limitations of dataprof 0.14.1 met by the study
+# Known limitations of dataprof met by the study
 
-These are documented behaviours, not defects.
+These are documented behaviours, not defects. Both were met on 0.14.1 and
+reproduce unchanged on 0.15.0 (the repeated-header script below prints the same
+`ValueError`, and the JSON files below profile as one row in the 0.15.0 run).
 
 ## A CSV with repeated header names is refused
 
@@ -22,7 +24,7 @@ print(list(pd.read_csv("dup_header.csv").columns))
 dp.profile_file("dup_header.csv")
 ```
 
-Output on 0.14.1:
+Output on 0.14.1 and 0.15.0:
 
 ```
 ['Price', 'Close', 'Close.1', 'High']
@@ -39,4 +41,6 @@ A JSON file shaped `{"publicdata": ..., "fields": ..., "records": [...]}`
 (`nationaldigitalau/qld-bushfire-incidents-current`, `data.json`) or a GeoJSON
 `FeatureCollection` (`anthonyylee/seattle-combined-tree-point`) profiles as one
 row with nested columns. The CSV and Parquet files of the same Queensland
-dataset give the real row count. The study compares those formats instead.
+dataset give the real row count, and their results are the ones to read. The
+two JSON series stay in `results/versions.csv` (19 pairs, 1 row each, all
+`pass`), and those passes check nothing.

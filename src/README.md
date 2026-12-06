@@ -42,20 +42,26 @@ Limits found by trying it:
 - `build_catalog.py` holds the hand-made selection (files compared, date
   column, reason) and writes `datasets.json` from the API: licence as Kaggle
   states it, the listed versions with dates and notes, and each compared file's
-  size per version.
+  size per version. The API lists the 10 newest versions only, so a rerun keeps
+  the versions an earlier run listed that have since left that window (with
+  their notes and hashes) and adds the new ones; run `hash_versions.py` after
+  it to hash the new versions.
 
 ## Pinned release
 
-`pyproject.toml` pins `dataprof==0.14.1`, the latest release on PyPI. These
-results are a first run; they will be rerun on 0.15.0 once it is published, and
-the rerun will be labelled as a separate result.
+`pyproject.toml` pins `dataprof==0.15.0`. The first run (12 pairs) was on
+0.14.1 and is kept apart in `results/0.14.1/`; the results in `results/` come
+from 0.15.0 and each row names its release (`dataprof_version`). Profile
+reports are cached per release in `data/reports/<version>/`, so a report of
+another release is never reused as a baseline.
 
 ## Harness
 
 - `run.py` downloads each listed version of each compared file, profiles it
-  once (reports cached in `data/reports/`, git-ignored: they hold sample
-  values), checks version N+1 against N with `policies/version-change.json`
-  and writes one row per pair to `results/versions.csv`. A pair already in the
+  once (reports cached in `data/reports/<dataprof version>/`, git-ignored: they hold
+  sample values), checks version N+1 against N with `policies/version-change.json`
+  plus the pair's `column_types` (the inferred type of every column of version N
+  that has a value, see `policies/README.md`) and writes one row per pair to `results/versions.csv`. A pair already in the
   CSV is skipped; a pair that ended in `error` is tried again.
 
   ```
@@ -70,11 +76,18 @@ the rerun will be labelled as a separate result.
   SHA-256 of both files, whether they are byte-identical, rows, columns and
   duplicate rows on each side, the verdict, the failed checks
   (`code:column`), checks that could not be decided, column type changes
-  (`column:old>new`), the age of the newest date, the Kaggle version note and
-  `note_mentions_change`, which stays empty until the note is read by hand.
+  (`column:old>new`), the number of columns given a declared type and the ones
+  left out (`types_declared`, `types_not_declared`), the age of the newest date,
+  the dataprof release, the Kaggle version note and `note_mentions_change`,
+  which stays empty until the note is read by hand (done for the failing pairs
+  only).
 - `confirm.py` re-derives every failed check (and every type change) with a
   DuckDB query on the downloaded files and writes `results/confirmations.csv`
-  with the outcome (`confirmed`, `refuted`, `mismatch`, `not_run`) and the SQL.
+  with the outcome (`confirmed`, `refuted`, `mismatch`, `not_run`), the SQL and
+  the dataprof release. A `column_type` failure or `column_type_changed`
+  diagnostic is checked by classifying the non-null values of the column in
+  both versions (boolean, date, integer, float, string) and comparing the class
+  with dataprof's type.
   It reads CSV with every column as text and applies dataprof's null tokens
   (empty or blank, `null` and `nan` in any case, `NA`, `N/A`, `n/a`, `#N/A`,
   `\N`, `None`) so counts are comparable. Run it from the repository root:

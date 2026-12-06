@@ -1,11 +1,27 @@
 # dataprof defects found by the study
 
 Each case has a reproduction on synthetic rows only. Version: dataprof 0.14.1
-from PyPI unless stated.
+from PyPI unless stated. The 0.15.0 run found no new defect: no pair crashed or
+was refused (0 errors in 161 pairs), and every number a query could check
+(rows and duplicate rows of 157 files, all 82 failed checks) matched.
 
-## 1. A column's type depends on where one zero-padded value sits (recheck on 0.15.0)
+## 1. A column's type depends on where one zero-padded value sits
 
-Status: reproduces on 0.14.1; it does not reproduce on the dataprof development build, so rerun the script below on 0.15.0 before reporting it.
+Status: reproduces on 0.14.1; fixed in 0.15.0 (rechecked on the 0.15.0 wheel,
+commit f3089f80). Do not report.
+
+Recheck on 0.15.0: the script below prints `integer` for all five positions
+(0.14.1 printed `string` at positions 0 and 50,000). A variant with 1, 10 and
+100 copies of `007` in 100,000 rows, each placed at four different offsets,
+types the column `integer` at every offset; with 1,000 and 2,000 copies (1 and
+2 percent) it types it `string` at every offset. So the type no longer depends
+on where the value sits, and a zero-padded share of 1 percent flips it, as the
+0.15 documentation states. In the real data, `REPORTING_AREA` of the Boston
+crime dataset (17 zero-padded values) is `float` in all eleven versions 119 to
+129 on 0.15.0, where 0.14.1 flipped it between `float` and `string` on four
+pairs.
+
+The text below is the original report on 0.14.1.
 
 A column of 100,000 numeric strings holds one `007`. The inferred type is
 `integer` or `string` depending only on the row where `007` sits. The same
@@ -52,11 +68,10 @@ Output on 0.14.1:
 Expected: one zero-padded value in 100,000 types the column the same wherever
 it sits. The documentation of the development tree says that from 0.15 at least
 1 percent of the numeric values must keep a leading zero to type a column as
-digit codes (`zero_padded_count`). The
-reproduction should be rerun on 0.15.0; if it still prints a mix of types, the
-defect stands.
+digit codes (`zero_padded_count`).
 
-Cost to the study: any `type_changes` entry that the confirmation query
-refutes (`results/confirmations.csv`, outcome `refuted`) may be this case.
+Cost to the study: the four `type_changes` entries of the first run that the
+confirmation query refuted (`results/0.14.1/confirmations.csv`, outcome
+`refuted`) were this case.
 
-Known limitations of 0.14.1 are in `known-limitations.md`.
+Known limitations of 0.14.1 and 0.15.0 are in `known-limitations.md`.
